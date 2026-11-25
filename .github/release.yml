@@ -1,0 +1,8 @@
+changelog:
+  categories:
+    - title: Novidades
+      labels: [enhancement, feature]
+    - title: Correções
+      labels: [bug, fix]
+    - title: Outras mudanças
+      labels: ["*"]

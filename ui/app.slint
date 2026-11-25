@@ -1,0 +1,63 @@
+import "../fonts/ms_sans_serif.ttf";
+import "../fonts/ms_sans_serif_bold.ttf";
+import { Win95 } from "tokens.slint";
+import { Bisel, TipoBisel } from "componentes/bisel.slint";
+
+component PainelStatus inherits Bisel {
+    in property <string> texto;
+    tipo: TipoBisel.painel;
+    height: 21px;
+    Text {
+        x: 6px;
+        text: texto;
+        font-size: Win95.texto;
+        color: Win95.preto;
+        vertical-alignment: center;
+        height: parent.height;
+    }
+}
+
+export component JanelaPrincipal inherits Window {
+    in property <string> versao: "0.0.0";
+    title: "Copiadora 95";
+    preferred-width: 1200px;
+    preferred-height: 704px;
+    min-width: 800px;
+    min-height: 500px;
+    background: Win95.face;
+    default-font-family: Win95.fonte;
+    default-font-size: Win95.texto;
+
+    VerticalLayout {
+        padding: 5px;
+        spacing: 6px;
+
+        Bisel {
+            tipo: TipoBisel.afundado;
+            vertical-stretch: 1;
+            VerticalLayout {
+                alignment: center;
+                spacing: 8px;
+                Text {
+                    text: "Copiadora 95";
+                    font-size: 12px;
+                    font-weight: 700;
+                    horizontal-alignment: center;
+                }
+                Text {
+                    text: "Prévia: a interface completa está sendo construída a partir do design (FigCraft).";
+                    color: Win95.texto-secundario;
+                    horizontal-alignment: center;
+                }
+            }
+        }
+
+        HorizontalLayout {
+            spacing: 2px;
+            height: 21px;
+            PainelStatus { texto: "Pronto"; width: 150px; }
+            PainelStatus { texto: "Nenhum destino definido"; horizontal-stretch: 1; }
+            PainelStatus { texto: "v" + versao; width: 104px; }
+        }
+    }
+}

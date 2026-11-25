@@ -1,0 +1,12 @@
+/target
+**/*.rs.bk
+
+# imagens de referência de terceiros (banco de imagens) — não redistribuir
+/examples/
+
+# versão antiga das telas (área de trabalho inteira) — substituída pelo FigCraft com componentes
+/out/
+/figcraft-src/svg/
+
+.DS_Store
+Thumbs.db

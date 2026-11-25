@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Copiadora 95 — telas</title>
+<link rel="stylesheet" href="w95.css">
+<style>
+  /* ajustes finos desta peça */
+  .toolbar { height: 40px; }
+  .tbtn { height: 33px; }
+  .tbtn svg { width: 16px; height: 16px; }
+  .frow > * { overflow: hidden; text-overflow: ellipsis; }
+  .thead { grid-template-columns: 20px 20px minmax(0,1fr) 70px 108px 100px; }
+  .frow  { grid-template-columns: 20px 20px minmax(0,1fr) 70px 108px 100px; }
+  .gauge { display: flex; align-items: center; gap: 5px; }
+  .gauge .prog { flex: 1; }
+  .spark { display:block; width: 100%; height: 44px; }
+</style>
+</head>
+<body>
+
+<!-- ============================ ÍCONES ============================ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-folder" viewBox="0 0 16 16">
+      <path d="M1 3h6l1.5 1H15v10H1z" fill="#000"/>
+      <path d="M2 4h5l1.5 1H14v8H2z" fill="#fdca00"/>
+      <path d="M2 6h12v1H2z" fill="#fff0a0"/>
+      <path d="M13 13h1v1h-1z" fill="#b8860b"/>
+    </symbol>
+    <symbol id="i-folder-open" viewBox="0 0 16 16">
+      <path d="M1 3h6l1.5 1H15v8H1z" fill="#000"/>
+      <path d="M2 4h5l1.5 1H14v6H2z" fill="#fdca00"/>
+      <path d="M1 8h14v6H1z" fill="#000"/>
+      <path d="M2 8h13l-2 5H1z" fill="#ffe580"/>
+      <path d="M2 8h13v1H2z" fill="#fffbe0"/>
+    </symbol>
+    <symbol id="i-drive" viewBox="0 0 16 16">
+      <rect x="1" y="3" width="14" height="11" fill="#000"/>
+      <rect x="2" y="4" width="12" height="9" fill="#c0c0c0"/>
+      <rect x="2" y="4" width="12" height="1" fill="#fff"/>
+      <rect x="3" y="7" width="7" height="2" fill="#808080"/>
+      <rect x="10" y="7" width="3" height="1" fill="#fff"/>
+      <rect x="3" y="10" width="2" height="2" fill="#00a800"/>
+    </symbol>
+    <symbol id="i-floppy" viewBox="0 0 16 16">
+      <rect x="2" y="2" width="12" height="12" fill="#000"/>
+      <rect x="3" y="3" width="10" height="10" fill="#20318f"/>
+      <rect x="5" y="3" width="6" height="4" fill="#c0c0c0"/>
+      <rect x="6" y="3" width="3" height="3" fill="#808080"/>
+      <rect x="4" y="9" width="8" height="4" fill="#fff"/>
+      <rect x="5" y="10" width="6" height="1" fill="#000080"/>
+    </symbol>
+    <symbol id="i-cd" viewBox="0 0 16 16">
+      <circle cx="8" cy="8" r="7" fill="#000"/>
+      <circle cx="8" cy="8" r="6" fill="#d8d8d8"/>
+      <circle cx="8" cy="8" r="4" fill="#f4f4f4"/>
+      <circle cx="8" cy="8" r="2" fill="#c0c0c0"/>
+      <circle cx="8" cy="8" r="1" fill="#fff"/>
+    </symbol>
+    <symbol id="i-pc" viewBox="0 0 16 16">
+      <rect x="1" y="2" width="14" height="10" fill="#000"/>
+      <rect x="2" y="3" width="12" height="8" fill="#c0c0c0"/>
+      <rect x="3" y="4" width="10" height="6" fill="#008080"/>
+      <rect x="4" y="5" width="3" height="1" fill="#00ffff"/>
+      <rect x="5" y="12" width="6" height="1" fill="#000"/>
+      <rect x="3" y="13" width="10" height="2" fill="#c0c0c0"/>
+      <rect x="3" y="13" width="10" height="1" fill="#fff"/>
+    </symbol>
+    <symbol id="i-doc" viewBox="0 0 16 16">
+      <path d="M3 1h7l3 3v11H3z" fill="#000"/>
+      <path d="M4 2h5l3 3v9H4z" fill="#fff"/>
+      <path d="M9 2v3h3" fill="#dfdfdf" stroke="#000" stroke-width="1"/>
+      <rect x="5" y="6" width="6" height="1" fill="#000080"/>
+      <rect x="5" y="8" width="6" height="1" fill="#000080"/>
+      <rect x="5" y="10" width="4" height="1" fill="#000080"/>
+    </symbol>
+    <symbol id="i-video" viewBox="0 0 16 16">
+      <path d="M3 1h7l3 3v11H3z" fill="#000"/>
+      <path d="M4 2h5l3 3v9H4z" fill="#fff"/>
+      <path d="M9 2v3h3" fill="#e0e0e0" stroke="#000" stroke-width="1"/>
+      <rect x="4" y="6" width="8" height="6" fill="#000"/>
+      <path d="M7 7l3 2-3 2z" fill="#fff"/>
+    </symbol>
+    <symbol id="i-xls" viewBox="0 0 16 16">
+      <path d="M3 1h7l3 3v11H3z" fill="#000"/>
+      <path d="M4 2h5l3 3v9H4z" fill="#fff"/>
+      <path d="M9 2v3h3" fill="#e0e0e0" stroke="#000" stroke-width="1"/>
+      <rect x="4" y="6" width="8" height="6" fill="#008000"/>
+      <rect x="5" y="7" width="6" height="1" fill="#fff"/>
+      <rect x="5" y="9" width="6" height="1" fill="#fff"/>
+      <rect x="7" y="7" width="1" height="5" fill="#fff"/>
+    </symbol>
+    <symbol id="i-exe" viewBox="0 0 16 16">
+      <path d="M3 1h7l3 3v11H3z" fill="#000"/>
+      <path d="M4 2h5l3 3v9H4z" fill="#fff"/>
+      <path d="M9 2v3h3" fill="#e0e0e0" stroke="#000" stroke-width="1"/>
+      <rect x="4" y="7" width="8" height="6" fill="#000"/>
+      <rect x="5" y="8" width="6" height="1" fill="#000080"/>
+      <rect x="5" y="10" width="6" height="2" fill="#c0c0c0"/>
+    </symbol>
+    <symbol id="i-back" viewBox="0 0 16 16">
+      <path d="M8 3L2 8l6 5v-3h6V6H8z" fill="#000"/>
+      <path d="M8 4L3 8l5 4v-3h6V7H8z" fill="#00a000"/>
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 16 16">
+      <path d="M8 1l6 6h-4v7H6V7H2z" fill="#000"/>
+      <path d="M8 2l5 5h-4v6H7V7H3z" fill="#00a000"/>
+    </symbol>
+    <symbol id="i-refresh" viewBox="0 0 16 16">
+      <path d="M12.5 6A5.2 5.2 0 0 0 4 5" fill="none" stroke="#008000" stroke-width="2"/>
+      <path d="M3.5 2.5v3.6h3.6" fill="none" stroke="#008000" stroke-width="2"/>
+      <path d="M3.5 10A5.2 5.2 0 0 0 12 11" fill="none" stroke="#008000" stroke-width="2"/>
+      <path d="M12.5 13.5v-3.6H8.9" fill="none" stroke="#008000" stroke-width="2"/>
+    </symbol>
+    <symbol id="i-newfolder" viewBox="0 0 16 16">
+      <path d="M1 3h6l1.5 1H15v10H1z" fill="#000"/>
+      <path d="M2 4h5l1.5 1H14v8H2z" fill="#fdca00"/>
+      <path d="M2 6h12v1H2z" fill="#fff0a0"/>
+      <rect x="9" y="9" width="4" height="1" fill="#008000"/>
+      <rect x="10.5" y="7.5" width="1" height="4" fill="#008000"/>
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 16 16">
+      <path d="M2 2h8v2H4v8H2z" fill="#000"/>
+      <path d="M3 2h7v1H4v8H3z" fill="#fff"/>
+      <path d="M6 5h8v10H6z" fill="#000"/>
+      <path d="M7 6h6v8H7z" fill="#fff"/>
+      <rect x="8" y="7" width="4" height="1" fill="#000080"/>
+      <rect x="8" y="9" width="4" height="1" fill="#000080"/>
+    </symbol>
+    <symbol id="i-paste" viewBox="0 0 16 16">
+      <path d="M3 2h10v13H3z" fill="#000"/>
+      <path d="M4 3h8v11H4z" fill="#c0a060"/>
+      <path d="M5 4h6v9H5z" fill="#fff"/>
+      <rect x="5" y="1" width="6" height="3" fill="#808080"/>
+      <rect x="6" y="5" width="4" height="1" fill="#000"/>
+      <rect x="6" y="7" width="4" height="1" fill="#000"/>
+    </symbol>
+    <symbol id="i-del" viewBox="0 0 16 16">
+      <path d="M3 1h7l3 3v11H3z" fill="#000"/>
+      <path d="M4 2h5l3 3v9H4z" fill="#fff"/>
+      <path d="M5 5l6 8M11 5l-6 8" stroke="#c00000" stroke-width="2"/>
+    </symbol>
+    <symbol id="i-props" viewBox="0 0 16 16">
+      <rect x="1" y="2" width="14" height="12" fill="#000"/>
+      <rect x="2" y="3" width="12" height="10" fill="#fff"/>
+      <rect x="2" y="3" width="12" height="3" fill="#000080"/>
+      <rect x="4" y="8" width="8" height="1" fill="#808080"/>
+      <rect x="7" y="7" width="2" height="3" fill="#000"/>
+      <rect x="4" y="11" width="8" height="1" fill="#808080"/>
+      <rect x="5" y="10" width="2" height="3" fill="#000"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 16 16">
+      <path d="M1 7h9V4l5 4-5 4V9H1z" fill="#000"/>
+      <path d="M2 8h9V7h2l2 1-2 1h-2V8H2z" fill="#00a000"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 16 16">
+      <circle cx="6.5" cy="6.5" r="4.5" fill="#fff" stroke="#000" stroke-width="2"/>
+      <rect x="10" y="9" width="2" height="2" fill="#000"/>
+      <rect x="11" y="10" width="4" height="2" fill="#000" transform="rotate(45 13 11)"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 9 8">
+      <path d="M1 4l2.2 2.2L8 1" fill="none" stroke="#000" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-trash" viewBox="0 0 16 16">
+      <path d="M3 4h10l-1 11H4z" fill="#000"/>
+      <path d="M4 5h8l-.8 9H4.8z" fill="#c0c0c0"/>
+      <rect x="2" y="2" width="12" height="3" fill="#000"/>
+      <rect x="3" y="3" width="10" height="1" fill="#c0c0c0"/>
+      <rect x="5" y="7" width="1" height="5" fill="#808080"/>
+      <rect x="8" y="7" width="1" height="5" fill="#808080"/>
+      <rect x="11" y="7" width="1" height="5" fill="#808080"/>
+    </symbol>
+    <symbol id="i-flag" viewBox="0 0 20 20">
+      <g transform="skewY(-6)">
+        <rect x="1" y="4" width="7" height="5" fill="#ff2020"/>
+        <rect x="9" y="3" width="7" height="5" fill="#00a800"/>
+        <rect x="1" y="10" width="7" height="5" fill="#0040d0"/>
+        <rect x="9" y="9" width="7" height="5" fill="#ffd000"/>
+      </g>
+      <path d="M1 4c3 2 12-2 17 1" stroke="#fff" stroke-width="1" fill="none" opacity=".7"/>
+    </symbol>
+    <symbol id="i-speaker" viewBox="0 0 16 16">
+      <path d="M2 6h3l4-3v10l-4-3H2z" fill="#000"/>
+      <path d="M11 5c2 1 2 5 0 6" fill="none" stroke="#000" stroke-width="1.5"/>
+      <path d="M13 3c3 2 3 8 0 10" fill="none" stroke="#000" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="i-info32" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="15" fill="#000"/>
+      <circle cx="16" cy="16" r="13" fill="#cfe0f5"/>
+      <circle cx="16" cy="16" r="11" fill="#000080"/>
+      <rect x="15" y="9" width="3" height="3" fill="#fff"/>
+      <rect x="14" y="13" width="4" height="9" fill="#fff"/>
+    </symbol>
+    <symbol id="i-err32" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="15" fill="#000"/>
+      <circle cx="16" cy="16" r="13" fill="#d00000"/>
+      <path d="M10 10l12 12M22 10L10 22" stroke="#fff" stroke-width="3"/>
+    </symbol>
+    <symbol id="i-info16" viewBox="0 0 16 16">
+      <circle cx="8" cy="8" r="7" fill="#000"/>
+      <circle cx="8" cy="8" r="6" fill="#cfe0f5"/>
+      <circle cx="8" cy="8" r="5" fill="#000080"/>
+      <rect x="7" y="4" width="2" height="2" fill="#fff"/>
+      <rect x="6" y="7" width="3" height="5" fill="#fff"/>
+    </symbol>
+    <symbol id="i-err16" viewBox="0 0 16 16">
+      <circle cx="8" cy="8" r="7" fill="#000"/>
+      <circle cx="8" cy="8" r="6" fill="#d00000"/>
+      <path d="M5 5l6 6M11 5l-6 6" stroke="#fff" stroke-width="2"/>
+    </symbol>
+    <symbol id="i-warn32" viewBox="0 0 32 32">
+      <path d="M16 1L31 30H1z" fill="#000"/>
+      <path d="M16 4l13 25H3z" fill="#ffd000"/>
+      <rect x="14" y="11" width="4" height="10" fill="#000"/>
+      <rect x="14" y="23" width="4" height="3" fill="#000"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="gallery">
+
+  <div class="gallery-head">
+    <h1>Copiadora 95</h1>
+    <p>Telas de desktop · 1280 × 800 · estilo Windows 95 · 5 estados</p>
+  </div>
+
+  <!-- ==========================================================
+       TELA 1 — SELEÇÃO
+       ========================================================== -->
+  <div class="board">
+    <div class="caption"><b>01 · Seleção de origem e destino</b><span>Estado inicial: origem escolhida, 4 itens marcados, fila vazia</span><span class="tag">1280×800</span></div>
+    <section class="desktop" data-tela="1" id="t1">
+
+      <div class="window" style="left:40px;top:36px;width:1200px;height:704px">
+        <div class="titlebar">
+          <span class="ico"><svg><use href="#i-folder"/></svg></span>
+          <span class="tb-title">Copiadora 95 — C:\Users\sp1d3r\Downloads</span>
+          <span class="tb-btns">
+            <span class="tb-btn min"></span>
+            <span class="tb-btn max"></span>
+            <span class="tb-btn close"></span>
+          </span>
+        </div>
+
+        <div class="menubar">
+          <div class="menu"><u>A</u>rquivo</div>
+          <div class="menu"><u>E</u>ditar</div>
+          <div class="menu">E<u>x</u>ibir</div>
+          <div class="menu"><u>I</u>r</div>
+          <div class="menu"><u>A</u>juda</div>
+        </div>
+
+        <div class="toolbar">
+          <div class="tbtn"><svg><use href="#i-back"/></svg>Voltar</div>
+          <div class="tbtn"><svg><use href="#i-up"/></svg>Acima</div>
+          <div class="tbtn"><svg><use href="#i-refresh"/></svg>Atualizar</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-newfolder"/></svg>Nova pasta</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-copy"/></svg>Copiar</div>
+          <div class="tbtn off"><svg><use href="#i-paste"/></svg>Colar</div>
+          <div class="tbtn"><svg><use href="#i-del"/></svg>Excluir</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-props"/></svg>Propriedades</div>
+        </div>
+
+        <div class="content">
+
+          <!-- coluna A: pastas -->
+          <div class="col" style="width:286px">
+            <div class="group fill">
+              <div class="legend">Pastas do computador</div>
+              <div class="body">
+                <div class="tree">
+                  <div class="trow"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Área de trabalho</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Meu computador</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Disco local (C:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Dados (D:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-floppy"/></svg><span>Disquete 3½ (A:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-cd"/></svg><span>CD-ROM (E:)</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-folder"/></svg><span>Documentos</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Pasta Pessoal</span></div>
+                  <div class="trow sel" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder-open"/></svg><span>Downloads</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Imagens</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Música</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw plus"></span><svg><use href="#i-folder"/></svg><span>Backups</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-trash"/></svg><span>Lixeira</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="group">
+              <div class="legend">Unidades</div>
+              <div class="gauge" style="margin-bottom:4px">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div>
+                  <div class="label">C: Sistema</div>
+                  <div class="prog mini" style="width:150px"><div class="fill" style="width:74%"></div></div>
+                </div>
+                <div class="hint" style="margin-left:auto">82,4 GB livres</div>
+              </div>
+              <div class="gauge">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div>
+                  <div class="label">D: Dados</div>
+                  <div class="prog mini" style="width:150px"><div class="fill" style="width:41%"></div></div>
+                </div>
+                <div class="hint" style="margin-left:auto">148,2 GB livres</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- coluna B: lista -->
+          <div class="col" style="flex:1">
+            <div class="crumb">
+              <svg><use href="#i-folder-open"/></svg>
+              <span>C:</span><span class="sep">›</span>
+              <span>Users</span><span class="sep">›</span>
+              <span>sp1d3r</span><span class="sep">›</span>
+              <span class="last">Downloads</span>
+              <span class="grip"></span>
+            </div>
+
+            <div class="list">
+              <div class="thead">
+                <div class="th"></div>
+                <div class="th"></div>
+                <div class="th">Nome <span class="sort"></span></div>
+                <div class="th" style="justify-content:flex-end">Tamanho</div>
+                <div class="th">Tipo</div>
+                <div class="th">Modificado</div>
+              </div>
+              <div class="tbody">
+                <div class="frow">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-folder"/></svg></div>
+                  <div class="name"><span>projeto_alpha</span></div>
+                  <div class="num">3,1 MB</div><div>Tipo de pasta</div><div>12/11/2026 14:02</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-folder"/></svg></div>
+                  <div class="name"><span>backup_fotos</span></div>
+                  <div class="num">1,1 MB</div><div>Tipo de pasta</div><div>09/11/2026 20:15</div>
+                </div>
+                <div class="frow sel">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-video"/></svg></div>
+                  <div class="name"><span>video_tutorial.mp4</span></div>
+                  <div class="num">18,4 MB</div><div>Vídeo MP4</div><div>21/11/2026 09:42</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>relatorio_final.docx</span></div>
+                  <div class="num">248 KB</div><div>Documento do Word</div><div>20/11/2026 16:31</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-xls"/></svg></div>
+                  <div class="name"><span>planilha_custos.xlsx</span></div>
+                  <div class="num">96 KB</div><div>Planilha do Excel</div><div>18/11/2026 11:08</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-exe"/></svg></div>
+                  <div class="name"><span>instalador_setup.exe</span></div>
+                  <div class="num">4,2 MB</div><div>Aplicativo</div><div>01/11/2026 22:47</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>notas.txt</span></div>
+                  <div class="num">2 KB</div><div>Documento de texto</div><div>22/11/2026 08:19</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-video"/></svg></div>
+                  <div class="name"><span>apresentacao.mkv</span></div>
+                  <div class="num">62,7 MB</div><div>Vídeo MKV</div><div>05/11/2026 19:03</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>contrato_2026.pdf</span></div>
+                  <div class="num">1,4 MB</div><div>Documento PDF</div><div>03/11/2026 10:55</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>logo_final.png</span></div>
+                  <div class="num">512 KB</div><div>Imagem PNG</div><div>28/10/2026 17:20</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>script_backup.sh</span></div>
+                  <div class="num">6 KB</div><div>Script Shell</div><div>27/10/2026 23:12</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-folder"/></svg></div>
+                  <div class="name"><span>rascunhos</span></div>
+                  <div class="num">—</div><div>Tipo de pasta</div><div>19/10/2026 07:40</div>
+                </div>
+              </div>
+              <div class="vscroll">
+                <div class="sb-btn up"></div>
+                <div class="thumb"></div>
+                <div class="sb-btn down"></div>
+              </div>
+            </div>
+            <div class="group fill" style="flex:0 0 186px">
+              <div class="legend">Registro</div>
+              <div class="body">
+                <div class="log">
+                  <div class="ln"><span class="t">[22:14:01]</span> Copiadora 95 v1.0 — iniciada</div>
+                  <div class="ln"><span class="t">[22:14:01]</span> Origem..: C:\Users\sp1d3r\Downloads</div>
+                  <div class="ln"><span class="t">[22:14:01]</span> Destino.: D:\Backup_2026</div>
+                  <div class="ln"><span class="t">[22:14:02]</span> 4 item(ns) na fila (26,8 MB)</div>
+                  <div class="ln"><span class="t">[22:14:02]</span> Espaço livre no destino: 148,2 GB</div>
+                  <div class="ln"><span class="t">[22:14:02]</span> Verificando permissões....... OK</div>
+                  <div class="ln"><span class="t">[22:14:02]</span> Verificando espaço livre..... OK</div>
+                  <div class="ln"><span class="t">[22:14:02]</span> Pronto. Aguardando "Enviar".</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- coluna C: destino + envio + progresso -->
+          <div class="col" style="width:336px">
+            <div class="group">
+              <div class="legend">Local de destino</div>
+              <div class="label" style="margin-bottom:3px">Copiar para:</div>
+              <div class="rowline">
+                <div class="field" style="flex:1"><span class="txt"><b>D:\Backup_2026\</b></span><span class="caret"></span></div>
+                <button class="btn" style="min-width:84px"><svg><use href="#i-search"/></svg>Navegar…</button>
+              </div>
+              <div class="hint" style="margin-top:4px">148,2 GB livres · a pasta será criada</div>
+            </div>
+
+            <div class="group">
+              <div class="legend">O que copiar?</div>
+              <div style="display:flex;gap:14px">
+                <div class="checkline"><span class="rb on"></span>Arquivos</div>
+                <div class="checkline"><span class="rb"></span>Pastas</div>
+                <div class="checkline"><span class="rb"></span>Ambos</div>
+              </div>
+              <div class="checkline"><span class="cb on"><svg><use href="#i-check"/></svg></span>Incluir subpastas</div>
+              <div class="checkline"><span class="cb on"><svg><use href="#i-check"/></svg></span>Manter estrutura de pastas</div>
+              <div class="checkline"><span class="cb"></span>Sobrescrever arquivos existentes</div>
+            </div>
+
+            <button class="btn def wide tall">Enviar <svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></button>
+            <div class="hint" style="text-align:center">4 itens · 26,8 MB → D:\Backup_2026</div>
+
+            <div class="group fill">
+              <div class="legend">Andamento</div>
+              <div class="body">
+                <div class="rowline between">
+                  <span>Pronto para copiar</span><b>0%</b>
+                </div>
+                <div class="prog" style="margin-top:4px"><div class="fill" style="width:0%"></div></div>
+                <div class="hint" style="margin-top:3px">0 de 26,8 MB · aguardando envio</div>
+                <div class="divider"></div>
+                <div class="queue">
+                  <div class="qitem">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">projeto_alpha</div>
+                    <div class="qstate">Aguardando</div>
+                    <div class="prog"><div class="fill" style="width:0%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">backup_fotos</div>
+                    <div class="qstate">Aguardando</div>
+                    <div class="prog"><div class="fill" style="width:0%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-video"/></svg>
+                    <div class="qname">video_tutorial.mp4</div>
+                    <div class="qstate">Aguardando</div>
+                    <div class="prog"><div class="fill" style="width:0%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-exe"/></svg>
+                    <div class="qname">instalador_setup.exe</div>
+                    <div class="qstate">Aguardando</div>
+                    <div class="prog"><div class="fill" style="width:0%"></div></div>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="rowline" style="justify-content:flex-end;gap:6px">
+                  <button class="btn off">Pausar</button>
+                  <button class="btn off">Cancelar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <div class="sb" style="width:150px">4 objetos selecionados</div>
+          <div class="sb" style="width:96px">26,8 MB</div>
+          <div class="sb grow">Destino: D:\Backup_2026 · 148,2 GB livres</div>
+          <div class="sb" style="width:104px">Downloads</div>
+        </div>
+      </div>
+
+      <div class="taskbar">
+        <div class="start"><svg><use href="#i-flag"/></svg>Iniciar</div>
+        <div class="tsep"></div>
+        <div class="taskbtn active"><svg><use href="#i-folder"/></svg>Copiadora 95 — Downloads</div>
+        <div class="taskbtn"><svg><use href="#i-pc"/></svg>Meu computador</div>
+        <div class="tray"><svg><use href="#i-speaker"/></svg><span>22:14</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==========================================================
+       TELA 2 — COPIANDO
+       ========================================================== -->
+  <div class="board">
+    <div class="caption"><b>02 · Copiando</b><span>Barra geral em 66%, item atual em 74%, taxa de transferência e previsão</span><span class="tag">1280×800</span></div>
+    <section class="desktop" data-tela="2" id="t2">
+
+      <div class="window" style="left:40px;top:36px;width:1200px;height:704px">
+        <div class="titlebar">
+          <span class="ico"><svg><use href="#i-folder"/></svg></span>
+          <span class="tb-title">Copiadora 95 — Copiando 2 de 4 itens…</span>
+          <span class="tb-btns"><span class="tb-btn min"></span><span class="tb-btn max"></span><span class="tb-btn close"></span></span>
+        </div>
+
+        <div class="menubar">
+          <div class="menu"><u>A</u>rquivo</div>
+          <div class="menu"><u>E</u>ditar</div>
+          <div class="menu">E<u>x</u>ibir</div>
+          <div class="menu"><u>I</u>r</div>
+          <div class="menu"><u>A</u>juda</div>
+        </div>
+
+        <div class="toolbar">
+          <div class="tbtn"><svg><use href="#i-back"/></svg>Voltar</div>
+          <div class="tbtn"><svg><use href="#i-up"/></svg>Acima</div>
+          <div class="tbtn"><svg><use href="#i-refresh"/></svg>Atualizar</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-newfolder"/></svg>Nova pasta</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-copy"/></svg>Copiar</div>
+          <div class="tbtn off"><svg><use href="#i-paste"/></svg>Colar</div>
+          <div class="tbtn"><svg><use href="#i-del"/></svg>Excluir</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-props"/></svg>Propriedades</div>
+        </div>
+
+        <div class="content">
+
+          <div class="col" style="width:286px">
+            <div class="group fill">
+              <div class="legend">Pastas do computador</div>
+              <div class="body">
+                <div class="tree">
+                  <div class="trow"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Área de trabalho</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Meu computador</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Disco local (C:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Dados (D:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-floppy"/></svg><span>Disquete 3½ (A:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-cd"/></svg><span>CD-ROM (E:)</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-folder"/></svg><span>Documentos</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Pasta Pessoal</span></div>
+                  <div class="trow sel" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder-open"/></svg><span>Downloads</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Imagens</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Música</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw plus"></span><svg><use href="#i-folder"/></svg><span>Backups</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-trash"/></svg><span>Lixeira</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="group">
+              <div class="legend">Unidades</div>
+              <div class="gauge" style="margin-bottom:4px">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div>
+                  <div class="label">C: Sistema</div>
+                  <div class="prog mini" style="width:150px"><div class="fill" style="width:74%"></div></div>
+                </div>
+                <div class="hint" style="margin-left:auto">82,4 GB livres</div>
+              </div>
+              <div class="gauge">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div>
+                  <div class="label">D: Dados</div>
+                  <div class="prog mini" style="width:150px"><div class="fill" style="width:41%"></div></div>
+                </div>
+                <div class="hint" style="margin-left:auto">148,2 GB livres</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="flex:1">
+            <div class="crumb">
+              <svg><use href="#i-folder-open"/></svg>
+              <span>C:</span><span class="sep">›</span><span>Users</span><span class="sep">›</span>
+              <span>sp1d3r</span><span class="sep">›</span><span class="last">Downloads</span>
+              <span class="grip"></span>
+            </div>
+
+            <div class="list">
+              <div class="thead">
+                <div class="th"></div><div class="th"></div>
+                <div class="th">Nome <span class="sort"></span></div>
+                <div class="th" style="justify-content:flex-end">Tamanho</div>
+                <div class="th">Tipo</div><div class="th">Modificado</div>
+              </div>
+              <div class="tbody">
+                <div class="frow">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-folder"/></svg></div>
+                  <div class="name"><span>projeto_alpha</span></div>
+                  <div class="num">3,1 MB</div><div>Tipo de pasta</div><div>12/11/2026 14:02</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-folder"/></svg></div>
+                  <div class="name"><span>backup_fotos</span></div>
+                  <div class="num">1,1 MB</div><div>Tipo de pasta</div><div>09/11/2026 20:15</div>
+                </div>
+                <div class="frow sel">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-video"/></svg></div>
+                  <div class="name"><span>video_tutorial.mp4</span></div>
+                  <div class="num">18,4 MB</div><div>Vídeo MP4</div><div>21/11/2026 09:42</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>relatorio_final.docx</span></div>
+                  <div class="num">248 KB</div><div>Documento do Word</div><div>20/11/2026 16:31</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-xls"/></svg></div>
+                  <div class="name"><span>planilha_custos.xlsx</span></div>
+                  <div class="num">96 KB</div><div>Planilha do Excel</div><div>18/11/2026 11:08</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb on"><svg><use href="#i-check"/></svg></span></div>
+                  <div><svg><use href="#i-exe"/></svg></div>
+                  <div class="name"><span>instalador_setup.exe</span></div>
+                  <div class="num">4,2 MB</div><div>Aplicativo</div><div>01/11/2026 22:47</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>notas.txt</span></div>
+                  <div class="num">2 KB</div><div>Documento de texto</div><div>22/11/2026 08:19</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-video"/></svg></div>
+                  <div class="name"><span>apresentacao.mkv</span></div>
+                  <div class="num">62,7 MB</div><div>Vídeo MKV</div><div>05/11/2026 19:03</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>contrato_2026.pdf</span></div>
+                  <div class="num">1,4 MB</div><div>Documento PDF</div><div>03/11/2026 10:55</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>logo_final.png</span></div>
+                  <div class="num">512 KB</div><div>Imagem PNG</div><div>28/10/2026 17:20</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-doc"/></svg></div>
+                  <div class="name"><span>script_backup.sh</span></div>
+                  <div class="num">6 KB</div><div>Script Shell</div><div>27/10/2026 23:12</div>
+                </div>
+                <div class="frow">
+                  <div><span class="cb"></span></div>
+                  <div><svg><use href="#i-folder"/></svg></div>
+                  <div class="name"><span>rascunhos</span></div>
+                  <div class="num">—</div><div>Tipo de pasta</div><div>19/10/2026 07:40</div>
+                </div>
+              </div>
+              <div class="vscroll">
+                <div class="sb-btn up"></div><div class="thumb"></div><div class="sb-btn down"></div>
+              </div>
+            </div>
+            <div class="group fill" style="flex:0 0 186px">
+              <div class="legend">Registro</div>
+              <div class="body">
+                <div class="log">
+                  <div class="ln"><span class="t">[22:14:03]</span> Enviando 4 item(ns)...</div>
+                  <div class="ln"><span class="t">[22:14:03]</span> projeto_alpha -> OK (3,1 MB)</div>
+                  <div class="ln"><span class="t">[22:14:04]</span> backup_fotos -> OK (1,1 MB)</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> video_tutorial.mp4 -> copiando 74%</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> video_tutorial.mp4 13,6 / 18,4 MB</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> buffer 512 KB | 24,6 MB/s</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> restam 00:00:07</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> próximo: instalador_setup.exe</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="width:336px">
+            <div class="group">
+              <div class="legend">Local de destino</div>
+              <div class="label" style="margin-bottom:3px">Copiar para:</div>
+              <div class="rowline">
+                <div class="field" style="flex:1"><span class="txt"><b>D:\Backup_2026\</b></span><span class="caret"></span></div>
+                <button class="btn off" style="min-width:84px"><svg><use href="#i-search"/></svg>Navegar…</button>
+              </div>
+              <div class="hint" style="margin-top:4px">148,2 GB livres · pasta criada</div>
+            </div>
+
+            <div class="group">
+              <div class="legend">O que copiar?</div>
+              <div style="display:flex;gap:14px">
+                <div class="checkline disabled"><span class="rb on"></span>Arquivos</div>
+                <div class="checkline disabled"><span class="rb"></span>Pastas</div>
+                <div class="checkline disabled"><span class="rb"></span>Ambos</div>
+              </div>
+              <div class="checkline disabled"><span class="cb on"><svg><use href="#i-check"/></svg></span>Incluir subpastas</div>
+              <div class="checkline disabled"><span class="cb on"><svg><use href="#i-check"/></svg></span>Manter estrutura de pastas</div>
+              <div class="checkline disabled"><span class="cb"></span>Sobrescrever arquivos existentes</div>
+            </div>
+
+            <button class="btn wide tall off">Enviar <svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></button>
+            <div class="hint" style="text-align:center">transferência em andamento…</div>
+
+            <div class="group fill">
+              <div class="legend">Andamento</div>
+              <div class="body">
+                <div class="rowline between">
+                  <span>Copiando <b>video_tutorial.mp4</b></span><b>66%</b>
+                </div>
+                <div class="prog" style="margin-top:4px"><div class="fill" style="width:66%"></div></div>
+                <div class="hint" style="margin-top:3px">17,8 MB de 26,8 MB · 24,6 MB/s · restam 00:00:07</div>
+                <div class="divider"></div>
+                <div class="queue">
+                  <div class="qitem done">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">projeto_alpha</div>
+                    <div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem done">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">backup_fotos</div>
+                    <div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-video"/></svg>
+                    <div class="qname">video_tutorial.mp4</div>
+                    <div class="qstate"><b>74%</b></div>
+                    <div class="prog"><div class="fill" style="width:74%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-exe"/></svg>
+                    <div class="qname">instalador_setup.exe</div>
+                    <div class="qstate">Aguardando</div>
+                    <div class="prog"><div class="fill" style="width:0%"></div></div>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="rowline between" style="align-items:flex-end">
+                  <div style="flex:1">
+                    <div class="hint">Velocidade (últimos 60 s)</div>
+                    <svg class="spark" viewBox="0 0 290 44" preserveAspectRatio="none">
+                      <rect x="0" y="0" width="290" height="44" fill="#fff"/>
+                      <g stroke="#c0c0c0" stroke-width="1">
+                        <path d="M0 11h290M0 22h290M0 33h290M58 0v44M116 0v44M174 0v44M232 0v44"/>
+                      </g>
+                      <path d="M0 34 L14 30 L28 33 L42 24 L56 27 L70 18 L84 22 L98 12 L112 16 L126 8 L140 14 L154 10 L168 20 L182 16 L196 22 L210 12 L224 18 L238 14 L252 20 L266 16 L280 24 L290 21"
+                            fill="none" stroke="#008000" stroke-width="2"/>
+                      <path d="M0 34 L14 30 L28 33 L42 24 L56 27 L70 18 L84 22 L98 12 L112 16 L126 8 L140 14 L154 10 L168 20 L182 16 L196 22 L210 12 L224 18 L238 14 L252 20 L266 16 L280 24 L290 21 L290 44 L0 44 Z"
+                            fill="#008000" opacity=".15"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="rowline" style="justify-content:flex-end;gap:6px">
+                  <button class="btn">Pausar</button>
+                  <button class="btn">Cancelar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <div class="sb" style="width:150px">Copiando 2 de 4 itens</div>
+          <div class="sb" style="width:110px">24,6 MB/s</div>
+          <div class="sb grow">Para: D:\Backup_2026 · restam 00:00:07</div>
+          <div class="sb" style="width:104px">66%</div>
+        </div>
+      </div>
+
+      <div class="taskbar">
+        <div class="start"><svg><use href="#i-flag"/></svg>Iniciar</div>
+        <div class="tsep"></div>
+        <div class="taskbtn active"><svg><use href="#i-folder"/></svg>Copiando 2 de 4 itens…</div>
+        <div class="taskbtn"><svg><use href="#i-pc"/></svg>Meu computador</div>
+        <div class="tray"><svg><use href="#i-speaker"/></svg><span>22:14</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==========================================================
+       TELA 3 — CONCLUÍDO
+       ========================================================== -->
+  <div class="board">
+    <div class="caption"><b>03 · Concluído</b><span>Confirmação com resumo da cópia e atalho para abrir o destino</span><span class="tag">1280×800</span></div>
+    <section class="desktop" data-tela="3" id="t3">
+
+      <div class="window" style="left:40px;top:36px;width:1200px;height:704px">
+        <div class="titlebar inactive">
+          <span class="ico"><svg><use href="#i-folder"/></svg></span>
+          <span class="tb-title">Copiadora 95 — C:\Users\sp1d3r\Downloads</span>
+          <span class="tb-btns"><span class="tb-btn min"></span><span class="tb-btn max"></span><span class="tb-btn close"></span></span>
+        </div>
+        <div class="menubar">
+          <div class="menu"><u>A</u>rquivo</div><div class="menu"><u>E</u>ditar</div><div class="menu">E<u>x</u>ibir</div><div class="menu"><u>I</u>r</div><div class="menu"><u>A</u>juda</div>
+        </div>
+        <div class="toolbar">
+          <div class="tbtn"><svg><use href="#i-back"/></svg>Voltar</div>
+          <div class="tbtn"><svg><use href="#i-up"/></svg>Acima</div>
+          <div class="tbtn"><svg><use href="#i-refresh"/></svg>Atualizar</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-newfolder"/></svg>Nova pasta</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-copy"/></svg>Copiar</div>
+          <div class="tbtn off"><svg><use href="#i-paste"/></svg>Colar</div>
+          <div class="tbtn"><svg><use href="#i-del"/></svg>Excluir</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-props"/></svg>Propriedades</div>
+        </div>
+
+        <div class="content">
+          <div class="col" style="width:286px">
+            <div class="group fill">
+              <div class="legend">Pastas do computador</div>
+              <div class="body">
+                <div class="tree">
+                  <div class="trow"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Área de trabalho</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Meu computador</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Disco local (C:)</span></div>
+                  <div class="trow sel" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Dados (D:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-floppy"/></svg><span>Disquete 3½ (A:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-cd"/></svg><span>CD-ROM (E:)</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-folder"/></svg><span>Documentos</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Pasta Pessoal</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Downloads</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Imagens</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw plus"></span><svg><use href="#i-folder"/></svg><span>Backups</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-trash"/></svg><span>Lixeira</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="group">
+              <div class="legend">Unidades</div>
+              <div class="gauge" style="margin-bottom:4px">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div><div class="label">C: Sistema</div><div class="prog mini" style="width:150px"><div class="fill" style="width:74%"></div></div></div>
+                <div class="hint" style="margin-left:auto">82,4 GB livres</div>
+              </div>
+              <div class="gauge">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div><div class="label">D: Dados</div><div class="prog mini" style="width:150px"><div class="fill" style="width:44%"></div></div></div>
+                <div class="hint" style="margin-left:auto">121,4 GB livres</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="flex:1">
+            <div class="crumb">
+              <svg><use href="#i-folder-open"/></svg>
+              <span>D:</span><span class="sep">›</span><span class="last">Backup_2026</span>
+              <span class="grip"></span>
+            </div>
+            <div class="list">
+              <div class="thead">
+                <div class="th"></div><div class="th"></div>
+                <div class="th">Nome <span class="sort"></span></div>
+                <div class="th" style="justify-content:flex-end">Tamanho</div>
+                <div class="th">Tipo</div><div class="th">Modificado</div>
+              </div>
+              <div class="tbody">
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-folder"/></svg></div><div class="name"><span>projeto_alpha</span></div><div class="num">3,1 MB</div><div>Tipo de pasta</div><div>22/11/2026 22:14</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-folder"/></svg></div><div class="name"><span>backup_fotos</span></div><div class="num">1,1 MB</div><div>Tipo de pasta</div><div>22/11/2026 22:14</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-video"/></svg></div><div class="name"><span>video_tutorial.mp4</span></div><div class="num">18,4 MB</div><div>Vídeo MP4</div><div>22/11/2026 22:14</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-exe"/></svg></div><div class="name"><span>instalador_setup.exe</span></div><div class="num">4,2 MB</div><div>Aplicativo</div><div>22/11/2026 22:14</div></div>
+              </div>
+              <div class="vscroll">
+                <div class="sb-btn up"></div><div class="thumb" style="height:42px;top:30px"></div><div class="sb-btn down"></div>
+              </div>
+            </div>
+            <div class="group fill" style="flex:0 0 186px">
+              <div class="legend">Registro</div>
+              <div class="body">
+                <div class="log">
+                  <div class="ln"><span class="t">[22:14:03]</span> Enviando 4 item(ns)...</div>
+                  <div class="ln"><span class="t">[22:14:04]</span> projeto_alpha -> OK (3,1 MB)</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> backup_fotos -> OK (1,1 MB)</div>
+                  <div class="ln"><span class="t">[22:14:11]</span> video_tutorial.mp4 -> OK (18,4 MB)</div>
+                  <div class="ln"><span class="t">[22:14:14]</span> instalador_setup.exe -> OK (4,2 MB)</div>
+                  <div class="ln"><span class="t">[22:14:14]</span> Concluído: 4 copiados, 0 erros.</div>
+                  <div class="ln"><span class="t">[22:14:14]</span> Espaço restante no destino: 121,4 GB</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="width:336px">
+            <div class="group">
+              <div class="legend">Local de destino</div>
+              <div class="label" style="margin-bottom:3px">Copiar para:</div>
+              <div class="rowline">
+                <div class="field" style="flex:1"><span class="txt"><b>D:\Backup_2026\</b></span><span class="caret"></span></div>
+                <button class="btn off" style="min-width:84px"><svg><use href="#i-search"/></svg>Navegar…</button>
+              </div>
+              <div class="hint" style="margin-top:4px">121,4 GB livres · pasta criada</div>
+            </div>
+            <div class="group">
+              <div class="legend">O que copiar?</div>
+              <div style="display:flex;gap:14px">
+                <div class="checkline disabled"><span class="rb on"></span>Arquivos</div>
+                <div class="checkline disabled"><span class="rb"></span>Pastas</div>
+                <div class="checkline disabled"><span class="rb"></span>Ambos</div>
+              </div>
+              <div class="checkline disabled"><span class="cb on"><svg><use href="#i-check"/></svg></span>Incluir subpastas</div>
+              <div class="checkline disabled"><span class="cb on"><svg><use href="#i-check"/></svg></span>Manter estrutura de pastas</div>
+              <div class="checkline disabled"><span class="cb"></span>Sobrescrever arquivos existentes</div>
+            </div>
+
+            <button class="btn wide tall off">Enviar <svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></button>
+            <div class="hint" style="text-align:center">4 itens · 26,8 MB copiados</div>
+
+            <div class="group fill">
+              <div class="legend">Andamento</div>
+              <div class="body">
+                <div class="rowline between"><span><b>Cópia concluída</b></span><b>100%</b></div>
+                <div class="prog" style="margin-top:4px"><div class="fill" style="width:100%"></div></div>
+                <div class="hint" style="margin-top:3px">26,8 MB em 00:00:11 · 2,4 MB/s · 0 erros</div>
+                <div class="divider"></div>
+                <div class="queue">
+                  <div class="qitem done">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">projeto_alpha</div><div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem done">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">backup_fotos</div><div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem done">
+                    <svg><use href="#i-video"/></svg>
+                    <div class="qname">video_tutorial.mp4</div><div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem done">
+                    <svg><use href="#i-exe"/></svg>
+                    <div class="qname">instalador_setup.exe</div><div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="rowline" style="justify-content:flex-end;gap:6px">
+                  <button class="btn off">Pausar</button>
+                  <button class="btn">Limpar fila</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <div class="sb" style="width:150px">Cópia concluída</div>
+          <div class="sb" style="width:110px">0 erros</div>
+          <div class="sb grow">D:\Backup_2026 · 26,8 MB copiados</div>
+          <div class="sb" style="width:104px">100%</div>
+        </div>
+      </div>
+
+      <!-- diálogo -->
+      <div class="dialog" style="left:410px;top:300px;width:460px">
+        <div class="titlebar">
+          <span class="ico"><svg><use href="#i-info16"/></svg></span>
+          <span class="tb-title">Cópia concluída</span>
+          <span class="tb-btns"><span class="tb-btn close"></span></span>
+        </div>
+        <div class="body">
+          <div class="dlg-msg">
+            <svg><use href="#i-info32"/></svg>
+            <div>
+              <h2>Cópia concluída com êxito</h2>
+              <p><b>26,8 MB</b> copiados para <b>D:\Backup_2026</b> em 00:00:11 (2,4 MB/s).</p>
+              <p class="small">Origem: C:\Users\sp1d3r\Downloads<br>4 itens copiados · 0 erros · 0 ignorados</p>
+              <p style="margin-top:8px">Deseja abrir a pasta de destino?</p>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <button class="btn def">Abrir destino</button>
+          <button class="btn">Fechar</button>
+        </div>
+      </div>
+
+      <div class="taskbar">
+        <div class="start"><svg><use href="#i-flag"/></svg>Iniciar</div>
+        <div class="tsep"></div>
+        <div class="taskbtn"><svg><use href="#i-folder"/></svg>Copiadora 95 — Downloads</div>
+        <div class="taskbtn active"><svg><use href="#i-pc"/></svg>Cópia concluída</div>
+        <div class="tray"><svg><use href="#i-speaker"/></svg><span>22:14</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==========================================================
+       TELA 4 — NAVEGAR / ESCOLHER DESTINO
+       ========================================================== -->
+  <div class="board">
+    <div class="caption"><b>04 · Escolher local de destino</b><span>Diálogo "Procurar pasta" com árvore de unidades e criação de pasta</span><span class="tag">1280×800</span></div>
+    <section class="desktop" data-tela="4" id="t4">
+
+      <div class="window" style="left:40px;top:36px;width:1200px;height:704px">
+        <div class="titlebar inactive">
+          <span class="ico"><svg><use href="#i-folder"/></svg></span>
+          <span class="tb-title">Copiadora 95 — C:\Users\sp1d3r\Downloads</span>
+          <span class="tb-btns"><span class="tb-btn min"></span><span class="tb-btn max"></span><span class="tb-btn close"></span></span>
+        </div>
+        <div class="menubar">
+          <div class="menu"><u>A</u>rquivo</div><div class="menu"><u>E</u>ditar</div><div class="menu">E<u>x</u>ibir</div><div class="menu"><u>I</u>r</div><div class="menu"><u>A</u>juda</div>
+        </div>
+        <div class="toolbar">
+          <div class="tbtn"><svg><use href="#i-back"/></svg>Voltar</div>
+          <div class="tbtn"><svg><use href="#i-up"/></svg>Acima</div>
+          <div class="tbtn"><svg><use href="#i-refresh"/></svg>Atualizar</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-newfolder"/></svg>Nova pasta</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-copy"/></svg>Copiar</div>
+          <div class="tbtn off"><svg><use href="#i-paste"/></svg>Colar</div>
+          <div class="tbtn"><svg><use href="#i-del"/></svg>Excluir</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-props"/></svg>Propriedades</div>
+        </div>
+
+        <div class="content">
+          <div class="col" style="width:286px">
+            <div class="group fill">
+              <div class="legend">Pastas do computador</div>
+              <div class="body">
+                <div class="tree">
+                  <div class="trow"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Área de trabalho</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Meu computador</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Disco local (C:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Dados (D:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-floppy"/></svg><span>Disquete 3½ (A:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-cd"/></svg><span>CD-ROM (E:)</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-folder"/></svg><span>Documentos</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Pasta Pessoal</span></div>
+                  <div class="trow sel" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder-open"/></svg><span>Downloads</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Imagens</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw plus"></span><svg><use href="#i-folder"/></svg><span>Backups</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-trash"/></svg><span>Lixeira</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="group">
+              <div class="legend">Unidades</div>
+              <div class="gauge" style="margin-bottom:4px">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div><div class="label">C: Sistema</div><div class="prog mini" style="width:150px"><div class="fill" style="width:74%"></div></div></div>
+                <div class="hint" style="margin-left:auto">82,4 GB livres</div>
+              </div>
+              <div class="gauge">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div><div class="label">D: Dados</div><div class="prog mini" style="width:150px"><div class="fill" style="width:41%"></div></div></div>
+                <div class="hint" style="margin-left:auto">148,2 GB livres</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="flex:1">
+            <div class="crumb">
+              <svg><use href="#i-folder-open"/></svg>
+              <span>C:</span><span class="sep">›</span><span>Users</span><span class="sep">›</span>
+              <span>sp1d3r</span><span class="sep">›</span><span class="last">Downloads</span>
+              <span class="grip"></span>
+            </div>
+            <div class="list">
+              <div class="thead">
+                <div class="th"></div><div class="th"></div>
+                <div class="th">Nome <span class="sort"></span></div>
+                <div class="th" style="justify-content:flex-end">Tamanho</div>
+                <div class="th">Tipo</div><div class="th">Modificado</div>
+              </div>
+              <div class="tbody">
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-folder"/></svg></div><div class="name"><span>projeto_alpha</span></div><div class="num">3,1 MB</div><div>Tipo de pasta</div><div>12/11/2026 14:02</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-folder"/></svg></div><div class="name"><span>backup_fotos</span></div><div class="num">1,1 MB</div><div>Tipo de pasta</div><div>09/11/2026 20:15</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-video"/></svg></div><div class="name"><span>video_tutorial.mp4</span></div><div class="num">18,4 MB</div><div>Vídeo MP4</div><div>21/11/2026 09:42</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-doc"/></svg></div><div class="name"><span>relatorio_final.docx</span></div><div class="num">248 KB</div><div>Documento do Word</div><div>20/11/2026 16:31</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-xls"/></svg></div><div class="name"><span>planilha_custos.xlsx</span></div><div class="num">96 KB</div><div>Planilha do Excel</div><div>18/11/2026 11:08</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-exe"/></svg></div><div class="name"><span>instalador_setup.exe</span></div><div class="num">4,2 MB</div><div>Aplicativo</div><div>01/11/2026 22:47</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-doc"/></svg></div><div class="name"><span>notas.txt</span></div><div class="num">2 KB</div><div>Documento de texto</div><div>22/11/2026 08:19</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-video"/></svg></div><div class="name"><span>apresentacao.mkv</span></div><div class="num">62,7 MB</div><div>Vídeo MKV</div><div>05/11/2026 19:03</div></div>
+              </div>
+              <div class="vscroll"><div class="sb-btn up"></div><div class="thumb"></div><div class="sb-btn down"></div></div>
+            </div>
+            <div class="group fill" style="flex:0 0 186px">
+              <div class="legend">Registro</div>
+              <div class="body">
+                <div class="log">
+                  <div class="ln"><span class="t">[22:15:08]</span> Abrindo "Procurar pasta"...</div>
+                  <div class="ln"><span class="t">[22:15:10]</span> Navegando em D:\</div>
+                  <div class="ln"><span class="t">[22:15:12]</span> Pasta selecionada: D:\Backup_2026</div>
+                  <div class="ln"><span class="t">[22:15:12]</span> 148,2 GB livres no destino</div>
+                  <div class="ln"><span class="t">[22:15:12]</span> A pasta será criada ao enviar.</div>
+                  <div class="ln"><span class="t">[22:15:12]</span> Aguardando confirmação (OK).</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="width:336px">
+            <div class="group">
+              <div class="legend">Local de destino</div>
+              <div class="label" style="margin-bottom:3px">Copiar para:</div>
+              <div class="rowline">
+                <div class="field" style="flex:1"><span class="txt"><b>D:\</b></span><span class="caret"></span></div>
+                <button class="btn pressed" style="min-width:84px"><svg><use href="#i-search"/></svg>Navegar…</button>
+              </div>
+              <div class="hint" style="margin-top:4px">148,2 GB livres em D:</div>
+            </div>
+            <div class="group">
+              <div class="legend">O que copiar?</div>
+              <div style="display:flex;gap:14px">
+                <div class="checkline"><span class="rb on"></span>Arquivos</div>
+                <div class="checkline"><span class="rb"></span>Pastas</div>
+                <div class="checkline"><span class="rb"></span>Ambos</div>
+              </div>
+              <div class="checkline"><span class="cb on"><svg><use href="#i-check"/></svg></span>Incluir subpastas</div>
+              <div class="checkline"><span class="cb on"><svg><use href="#i-check"/></svg></span>Manter estrutura de pastas</div>
+              <div class="checkline"><span class="cb"></span>Sobrescrever arquivos existentes</div>
+            </div>
+            <button class="btn def wide tall">Enviar <svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></button>
+            <div class="hint" style="text-align:center">escolha a pasta de destino</div>
+            <div class="group fill">
+              <div class="legend">Andamento</div>
+              <div class="body">
+                <div class="rowline between"><span>Pronto para copiar</span><b>0%</b></div>
+                <div class="prog" style="margin-top:4px"><div class="fill" style="width:0%"></div></div>
+                <div class="hint" style="margin-top:3px">0 itens na fila</div>
+                <div class="divider"></div>
+                <div class="queue" style="justify-content:center;align-items:center;text-align:center">
+                  <svg style="width:48px;height:48px;opacity:.45"><use href="#i-folder-open"/></svg>
+                  <div class="hint" style="margin-top:6px">Nenhuma transferência<br>em andamento</div>
+                </div>
+                <div class="divider"></div>
+                <div class="rowline" style="justify-content:flex-end;gap:6px">
+                  <button class="btn off">Pausar</button>
+                  <button class="btn off">Cancelar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <div class="sb" style="width:150px">Pronto</div>
+          <div class="sb" style="width:96px">0 itens</div>
+          <div class="sb grow">Destino não definido</div>
+          <div class="sb" style="width:104px">Downloads</div>
+        </div>
+      </div>
+
+      <!-- diálogo procurar pasta -->
+      <div class="dialog" style="left:360px;top:120px;width:560px;height:380px">
+        <div class="titlebar">
+          <span class="ico"><svg><use href="#i-folder"/></svg></span>
+          <span class="tb-title">Procurar pasta</span>
+          <span class="tb-btns"><span class="tb-btn close"></span></span>
+        </div>
+        <div class="body" style="display:flex;flex-direction:column;gap:8px;flex:1;min-height:0">
+          <div class="label">Selecione a pasta de destino:</div>
+          <div class="rowline">
+            <div class="field" style="flex:1"><span class="txt"><b>D:\Backup_2026</b></span><span class="caret"></span></div>
+            <button class="btn" style="min-width:96px"><svg><use href="#i-newfolder"/></svg>Nova pasta</button>
+          </div>
+          <div class="tree" style="flex:1">
+            <div class="trow"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Meu computador</span></div>
+            <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-drive"/></svg><span>Disco local (C:)</span></div>
+            <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Arquivos de programas</span></div>
+            <div class="trow" style="padding-left:30px"><span class="tw"></span><svg><use href="#i-folder"/></svg><span>Users</span></div>
+            <div class="trow" style="padding-left:45px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>sp1d3r</span></div>
+            <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-drive"/></svg><span>Dados (D:)</span></div>
+            <div class="trow sel" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder-open"/></svg><span>Backup_2026</span></div>
+            <div class="trow" style="padding-left:45px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>fotos_2025</span></div>
+            <div class="trow" style="padding-left:45px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>documentos</span></div>
+            <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Filmes</span></div>
+            <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-floppy"/></svg><span>Disquete 3½ (A:)</span></div>
+            <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-cd"/></svg><span>CD-ROM (E:)</span></div>
+          </div>
+          <div class="hint">Pasta: <b>D:\Backup_2026</b> · 148,2 GB livres</div>
+        </div>
+        <div class="foot">
+          <button class="btn def" style="min-width:84px">OK</button>
+          <button class="btn" style="min-width:84px">Cancelar</button>
+        </div>
+      </div>
+
+      <div class="taskbar">
+        <div class="start"><svg><use href="#i-flag"/></svg>Iniciar</div>
+        <div class="tsep"></div>
+        <div class="taskbtn"><svg><use href="#i-folder"/></svg>Copiadora 95 — Downloads</div>
+        <div class="taskbtn active"><svg><use href="#i-folder"/></svg>Procurar pasta</div>
+        <div class="tray"><svg><use href="#i-speaker"/></svg><span>22:15</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==========================================================
+       TELA 5 — ERRO
+       ========================================================== -->
+  <div class="board">
+    <div class="caption"><b>05 · Erro de cópia</b><span>Arquivo em uso: tentar novamente, ignorar ou cancelar a fila</span><span class="tag">1280×800</span></div>
+    <section class="desktop" data-tela="5" id="t5">
+
+      <div class="window" style="left:40px;top:36px;width:1200px;height:704px">
+        <div class="titlebar inactive">
+          <span class="ico"><svg><use href="#i-folder"/></svg></span>
+          <span class="tb-title">Copiadora 95 — Erro durante a cópia</span>
+          <span class="tb-btns"><span class="tb-btn min"></span><span class="tb-btn max"></span><span class="tb-btn close"></span></span>
+        </div>
+        <div class="menubar">
+          <div class="menu"><u>A</u>rquivo</div><div class="menu"><u>E</u>ditar</div><div class="menu">E<u>x</u>ibir</div><div class="menu"><u>I</u>r</div><div class="menu"><u>A</u>juda</div>
+        </div>
+        <div class="toolbar">
+          <div class="tbtn"><svg><use href="#i-back"/></svg>Voltar</div>
+          <div class="tbtn"><svg><use href="#i-up"/></svg>Acima</div>
+          <div class="tbtn"><svg><use href="#i-refresh"/></svg>Atualizar</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-newfolder"/></svg>Nova pasta</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-copy"/></svg>Copiar</div>
+          <div class="tbtn off"><svg><use href="#i-paste"/></svg>Colar</div>
+          <div class="tbtn"><svg><use href="#i-del"/></svg>Excluir</div>
+          <div class="tb-sep"></div>
+          <div class="tbtn"><svg><use href="#i-props"/></svg>Propriedades</div>
+        </div>
+
+        <div class="content">
+          <div class="col" style="width:286px">
+            <div class="group fill">
+              <div class="legend">Pastas do computador</div>
+              <div class="body">
+                <div class="tree">
+                  <div class="trow"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Área de trabalho</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-pc"/></svg><span>Meu computador</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Disco local (C:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-drive"/></svg><span>Dados (D:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-floppy"/></svg><span>Disquete 3½ (A:)</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-cd"/></svg><span>CD-ROM (E:)</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw"></span><svg><use href="#i-folder"/></svg><span>Documentos</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Pasta Pessoal</span></div>
+                  <div class="trow sel" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder-open"/></svg><span>Downloads</span></div>
+                  <div class="trow" style="padding-left:30px"><span class="tw none"></span><svg><use href="#i-folder"/></svg><span>Imagens</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw plus"></span><svg><use href="#i-folder"/></svg><span>Backups</span></div>
+                  <div class="trow" style="padding-left:15px"><span class="tw none"></span><svg><use href="#i-trash"/></svg><span>Lixeira</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="group">
+              <div class="legend">Unidades</div>
+              <div class="gauge" style="margin-bottom:4px">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div><div class="label">C: Sistema</div><div class="prog mini" style="width:150px"><div class="fill" style="width:74%"></div></div></div>
+                <div class="hint" style="margin-left:auto">82,4 GB livres</div>
+              </div>
+              <div class="gauge">
+                <svg style="width:16px;height:16px"><use href="#i-drive"/></svg>
+                <div><div class="label">D: Dados</div><div class="prog mini" style="width:150px"><div class="fill" style="width:41%"></div></div></div>
+                <div class="hint" style="margin-left:auto">148,2 GB livres</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="flex:1">
+            <div class="crumb">
+              <svg><use href="#i-folder-open"/></svg>
+              <span>C:</span><span class="sep">›</span><span>Users</span><span class="sep">›</span>
+              <span>sp1d3r</span><span class="sep">›</span><span class="last">Downloads</span>
+              <span class="grip"></span>
+            </div>
+            <div class="list">
+              <div class="thead">
+                <div class="th"></div><div class="th"></div>
+                <div class="th">Nome <span class="sort"></span></div>
+                <div class="th" style="justify-content:flex-end">Tamanho</div>
+                <div class="th">Tipo</div><div class="th">Modificado</div>
+              </div>
+              <div class="tbody">
+                <div class="frow"><div><span class="cb on"><svg><use href="#i-check"/></svg></span></div><div><svg><use href="#i-folder"/></svg></div><div class="name"><span>projeto_alpha</span></div><div class="num">3,1 MB</div><div>Tipo de pasta</div><div>12/11/2026 14:02</div></div>
+                <div class="frow"><div><span class="cb on"><svg><use href="#i-check"/></svg></span></div><div><svg><use href="#i-folder"/></svg></div><div class="name"><span>backup_fotos</span></div><div class="num">1,1 MB</div><div>Tipo de pasta</div><div>09/11/2026 20:15</div></div>
+                <div class="frow sel"><div><span class="cb on"><svg><use href="#i-check"/></svg></span></div><div><svg><use href="#i-video"/></svg></div><div class="name"><span>video_tutorial.mp4</span></div><div class="num">18,4 MB</div><div>Vídeo MP4</div><div>21/11/2026 09:42</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-doc"/></svg></div><div class="name"><span>relatorio_final.docx</span></div><div class="num">248 KB</div><div>Documento do Word</div><div>20/11/2026 16:31</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-xls"/></svg></div><div class="name"><span>planilha_custos.xlsx</span></div><div class="num">96 KB</div><div>Planilha do Excel</div><div>18/11/2026 11:08</div></div>
+                <div class="frow"><div><span class="cb on"><svg><use href="#i-check"/></svg></span></div><div><svg><use href="#i-exe"/></svg></div><div class="name"><span>instalador_setup.exe</span></div><div class="num">4,2 MB</div><div>Aplicativo</div><div>01/11/2026 22:47</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-doc"/></svg></div><div class="name"><span>notas.txt</span></div><div class="num">2 KB</div><div>Documento de texto</div><div>22/11/2026 08:19</div></div>
+                <div class="frow"><div><span class="cb"></span></div><div><svg><use href="#i-video"/></svg></div><div class="name"><span>apresentacao.mkv</span></div><div class="num">62,7 MB</div><div>Vídeo MKV</div><div>05/11/2026 19:03</div></div>
+              </div>
+              <div class="vscroll"><div class="sb-btn up"></div><div class="thumb"></div><div class="sb-btn down"></div></div>
+            </div>
+            <div class="group fill" style="flex:0 0 186px">
+              <div class="legend">Registro</div>
+              <div class="body">
+                <div class="log">
+                  <div class="ln"><span class="t">[22:14:03]</span> Enviando 4 item(ns)...</div>
+                  <div class="ln"><span class="t">[22:14:04]</span> projeto_alpha -> OK (3,1 MB)</div>
+                  <div class="ln"><span class="t">[22:14:05]</span> backup_fotos -> OK (1,1 MB)</div>
+                  <div class="ln err">[22:14:09] ERRO 32: arquivo em uso</div>
+                  <div class="ln"><span class="t">[22:14:09]</span> video_tutorial.mp4 interrompido</div>
+                  <div class="ln"><span class="t">[22:14:09]</span> Fila pausada. Aguardando decisão.</div>
+                  <div class="ln"><span class="t">[22:14:09]</span> Nenhum arquivo removido da origem.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col" style="width:336px">
+            <div class="group">
+              <div class="legend">Local de destino</div>
+              <div class="label" style="margin-bottom:3px">Copiar para:</div>
+              <div class="rowline">
+                <div class="field" style="flex:1"><span class="txt"><b>D:\Backup_2026\</b></span><span class="caret"></span></div>
+                <button class="btn off" style="min-width:84px"><svg><use href="#i-search"/></svg>Navegar…</button>
+              </div>
+              <div class="hint" style="margin-top:4px">148,2 GB livres · pasta criada</div>
+            </div>
+            <div class="group">
+              <div class="legend">O que copiar?</div>
+              <div style="display:flex;gap:14px">
+                <div class="checkline disabled"><span class="rb on"></span>Arquivos</div>
+                <div class="checkline disabled"><span class="rb"></span>Pastas</div>
+                <div class="checkline disabled"><span class="rb"></span>Ambos</div>
+              </div>
+              <div class="checkline disabled"><span class="cb on"><svg><use href="#i-check"/></svg></span>Incluir subpastas</div>
+              <div class="checkline disabled"><span class="cb on"><svg><use href="#i-check"/></svg></span>Manter estrutura de pastas</div>
+              <div class="checkline disabled"><span class="cb"></span>Sobrescrever arquivos existentes</div>
+            </div>
+            <button class="btn wide tall off">Enviar <svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></button>
+            <div class="hint" style="text-align:center">transferência interrompida</div>
+
+            <div class="group fill">
+              <div class="legend">Andamento</div>
+              <div class="body">
+                <div class="rowline between"><span><b>Erro</b> em video_tutorial.mp4</span><b>66%</b></div>
+                <div class="prog" style="margin-top:4px"><div class="fill" style="width:66%"></div></div>
+                <div class="hint warn" style="margin-top:3px">A cópia foi interrompida · 17,8 MB de 26,8 MB</div>
+                <div class="divider"></div>
+                <div class="queue">
+                  <div class="qitem done">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">projeto_alpha</div><div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem done">
+                    <svg><use href="#i-folder"/></svg>
+                    <div class="qname">backup_fotos</div><div class="qstate">Concluído</div>
+                    <div class="prog"><div class="fill" style="width:100%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-video"/></svg>
+                    <div class="qname">video_tutorial.mp4</div><div class="qstate err">Falhou</div>
+                    <div class="prog"><div class="fill" style="width:74%"></div></div>
+                  </div>
+                  <div class="qitem">
+                    <svg><use href="#i-exe"/></svg>
+                    <div class="qname">instalador_setup.exe</div><div class="qstate">Aguardando</div>
+                    <div class="prog"><div class="fill" style="width:0%"></div></div>
+                  </div>
+                </div>
+                <div class="divider"></div>
+                <div class="rowline" style="justify-content:flex-end;gap:6px">
+                  <button class="btn">Pausar</button>
+                  <button class="btn">Cancelar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="statusbar">
+          <div class="sb" style="width:150px">Erro durante a cópia</div>
+          <div class="sb" style="width:110px">1 erro</div>
+          <div class="sb grow">D:\Backup_2026 · aguardando decisão</div>
+          <div class="sb" style="width:104px">66%</div>
+        </div>
+      </div>
+
+      <div class="dialog" style="left:352px;top:270px;width:506px">
+        <div class="titlebar">
+          <span class="ico"><svg><use href="#i-err16"/></svg></span>
+          <span class="tb-title">Erro de cópia</span>
+          <span class="tb-btns"><span class="tb-btn close"></span></span>
+        </div>
+        <div class="body">
+          <div class="dlg-msg">
+            <svg><use href="#i-err32"/></svg>
+            <div>
+              <h2>Não foi possível copiar “video_tutorial.mp4”</h2>
+              <p>O arquivo está sendo usado por outro programa. Feche o programa que o está utilizando e clique em <b>Tentar novamente</b>.</p>
+              <p class="small">Erro 32: O processo não tem acesso ao arquivo.<br>Destino: D:\Backup_2026\video_tutorial.mp4</p>
+              <div class="checkline" style="margin-top:8px"><span class="cb"><svg><use href="#i-check"/></svg></span>Aplicar a todos os itens restantes</div>
+            </div>
+          </div>
+        </div>
+        <div class="foot">
+          <button class="btn def" style="min-width:112px">Tentar novamente</button>
+          <button class="btn" style="min-width:78px">Ignorar</button>
+          <button class="btn" style="min-width:78px">Cancelar</button>
+        </div>
+      </div>
+
+      <div class="taskbar">
+        <div class="start"><svg><use href="#i-flag"/></svg>Iniciar</div>
+        <div class="tsep"></div>
+        <div class="taskbtn"><svg><use href="#i-folder"/></svg>Copiadora 95 — Downloads</div>
+        <div class="taskbtn active"><svg><use href="#i-err16"/></svg>Erro de cópia</div>
+        <div class="tray"><svg><use href="#i-speaker"/></svg><span>22:15</span></div>
+      </div>
+    </section>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    var p = new URLSearchParams(location.search);
+    if (p.has('only')) {
+      document.body.classList.add('export');
+      var n = p.get('only') || '1';
+      document.querySelectorAll('.desktop').forEach(function (d) {
+        if (d.dataset.tela !== n) d.classList.add('off');
+      });
+    }
+  })();
+</script>
+</body>
+</html>

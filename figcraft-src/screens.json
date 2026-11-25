@@ -1,0 +1,7420 @@
+[
+ {
+  "type": "frame",
+  "kind": "window",
+  "name": "01 · Seleção de origem e destino",
+  "x": 0,
+  "y": 0,
+  "w": 1200,
+  "h": 704,
+  "children": [
+   {
+    "type": "inst",
+    "comp": "titlebar",
+    "v": "Ativa",
+    "x": 5,
+    "y": 5,
+    "w": 1190,
+    "h": 22,
+    "props": {
+     "Título": "Copiadora 95 — C:\\Users\\sp1d3r\\Downloads",
+     "Minimizar e maximizar": true
+    },
+    "icon": "i-folder"
+   },
+   {
+    "type": "inst",
+    "comp": "menubar",
+    "x": 5,
+    "y": 27,
+    "w": 1190,
+    "h": 20
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de ferramentas",
+    "x": 5,
+    "y": 47,
+    "w": 1190,
+    "h": 40,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 2,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Voltar"
+      },
+      "icon": "i-back"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 57,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Acima"
+      },
+      "icon": "i-up"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 112,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Atualizar"
+      },
+      "icon": "i-refresh"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 170,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 176,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Nova pasta"
+      },
+      "icon": "i-newfolder"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 234,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 240,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Copiar"
+      },
+      "icon": "i-copy"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Desabilitado",
+      "x": 295,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Colar"
+      },
+      "icon": "i-paste"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 350,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Excluir"
+      },
+      "icon": "i-del"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 408,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 414,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Propriedades"
+      },
+      "icon": "i-props"
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Pastas do computador",
+    "x": 10,
+    "y": 88,
+    "w": 286,
+    "h": 504.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 504.5,
+      "props": {
+       "Título": "Pastas do computador"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Árvore",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 479.5,
+      "children": [
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 5,
+        "w": 262,
+        "h": 19,
+        "pad": 0,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Área de trabalho"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 24,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Meu computador"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 43,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Disco local (C:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 62,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Dados (D:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 81,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-floppy",
+        "props": {
+         "Rótulo": "Disquete 3½ (A:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 100,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-cd",
+        "props": {
+         "Rótulo": "CD-ROM (E:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 119,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Documentos"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 138,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Pasta Pessoal"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": true,
+        "x": 4,
+        "y": 157,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder-open",
+        "props": {
+         "Rótulo": "Downloads"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 176,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Imagens"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 195,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Música"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Mais",
+        "sel": false,
+        "x": 4,
+        "y": 214,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Backups"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 233,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-trash",
+        "props": {
+         "Rótulo": "Lixeira"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Unidades",
+    "x": 10,
+    "y": 593.5,
+    "w": 286,
+    "h": 76.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 76.5,
+      "props": {
+       "Título": "Unidades"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "C: Sistema",
+       "Livre": "82,4 GB livres"
+      },
+      "fill": 106.55
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 44.75,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "D: Dados",
+       "Livre": "148,2 GB livres"
+      },
+      "fill": 59.03
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "crumb",
+    "x": 304,
+    "y": 94,
+    "w": 542,
+    "h": 24,
+    "props": {
+     "Caminho": "C:  ›  Users  ›  sp1d3r  ›",
+     "Pasta atual": "Downloads"
+    },
+    "icon": "i-folder-open"
+   },
+   {
+    "type": "frame",
+    "kind": "sunken",
+    "name": "Lista de arquivos",
+    "x": 304,
+    "y": 125,
+    "w": 542,
+    "h": 352,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 2,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 22,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 42,
+      "y": 2,
+      "w": 205,
+      "h": 20,
+      "props": {
+       "Rótulo": "Nome",
+       "Ordenação": true
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Direita",
+      "x": 247,
+      "y": 2,
+      "w": 70,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tamanho",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 317,
+      "y": 2,
+      "w": 108,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tipo",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 425,
+      "y": 2,
+      "w": 100,
+      "h": 20,
+      "props": {
+       "Rótulo": "Modificado",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 22,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "projeto_alpha",
+       "Tamanho": "3,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "12/11/2026 14:02"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 43,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "backup_fotos",
+       "Tamanho": "1,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "09/11/2026 20:15"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": true,
+      "on": true,
+      "x": 2,
+      "y": 64,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Tamanho": "18,4 MB",
+       "Tipo": "Vídeo MP4",
+       "Modificado": "21/11/2026 09:42"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 85,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "relatorio_final.docx",
+       "Tamanho": "248 KB",
+       "Tipo": "Documento do Word",
+       "Modificado": "20/11/2026 16:31"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 106,
+      "w": 523,
+      "h": 21,
+      "icon": "i-xls",
+      "props": {
+       "Nome": "planilha_custos.xlsx",
+       "Tamanho": "96 KB",
+       "Tipo": "Planilha do Excel",
+       "Modificado": "18/11/2026 11:08"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 127,
+      "w": 523,
+      "h": 21,
+      "icon": "i-exe",
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Tamanho": "4,2 MB",
+       "Tipo": "Aplicativo",
+       "Modificado": "01/11/2026 22:47"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 148,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "notas.txt",
+       "Tamanho": "2 KB",
+       "Tipo": "Documento de texto",
+       "Modificado": "22/11/2026 08:19"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 169,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "apresentacao.mkv",
+       "Tamanho": "62,7 MB",
+       "Tipo": "Vídeo MKV",
+       "Modificado": "05/11/2026 19:03"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 190,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "contrato_2026.pdf",
+       "Tamanho": "1,4 MB",
+       "Tipo": "Documento PDF",
+       "Modificado": "03/11/2026 10:55"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 211,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "logo_final.png",
+       "Tamanho": "512 KB",
+       "Tipo": "Imagem PNG",
+       "Modificado": "28/10/2026 17:20"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 232,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "script_backup.sh",
+       "Tamanho": "6 KB",
+       "Tipo": "Script Shell",
+       "Modificado": "27/10/2026 23:12"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 253,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "rascunhos",
+       "Tamanho": "—",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "19/10/2026 07:40"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "vscroll",
+      "x": 525,
+      "y": 2,
+      "w": 15,
+      "h": 348
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Registro",
+    "x": 304,
+    "y": 478,
+    "w": 542,
+    "h": 192,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 542,
+      "h": 192,
+      "props": {
+       "Título": "Registro"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Registro",
+      "x": 8,
+      "y": 17,
+      "w": 526,
+      "h": 167,
+      "children": [
+       {
+        "type": "text",
+        "x": 8,
+        "base": 16,
+        "runs": [
+         {
+          "t": "[22:14:01]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Copiadora 95 v1.0 — iniciada",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 30,
+        "runs": [
+         {
+          "t": "[22:14:01]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Origem..: C:\\Users\\sp1d3r\\Downloads",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 44,
+        "runs": [
+         {
+          "t": "[22:14:01]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Destino.: D:\\Backup_2026",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 58,
+        "runs": [
+         {
+          "t": "[22:14:02]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " 4 item(ns) na fila (26,8 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 72,
+        "runs": [
+         {
+          "t": "[22:14:02]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Espaço livre no destino: 148,2 GB",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 86,
+        "runs": [
+         {
+          "t": "[22:14:02]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Verificando permissões....... OK",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 100,
+        "runs": [
+         {
+          "t": "[22:14:02]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Verificando espaço livre..... OK",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 114,
+        "runs": [
+         {
+          "t": "[22:14:02]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Pronto. Aguardando \"Enviar\".",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Local de destino",
+    "x": 854,
+    "y": 88,
+    "w": 336,
+    "h": 82.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 82.5,
+      "props": {
+       "Título": "Local de destino"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Copiar para:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "field",
+      "v": "Combo",
+      "x": 8,
+      "y": 34.25,
+      "w": 222,
+      "h": 22,
+      "props": {
+       "Valor": "D:\\Backup_2026\\"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 236,
+      "y": 33.75,
+      "w": 92,
+      "h": 23,
+      "props": {
+       "Rótulo": "Navegar…",
+       "Mostrar ícone": true
+      },
+      "icon": "i-search"
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 70.75,
+      "runs": [
+       {
+        "t": "148,2 GB livres · a pasta será criada",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · O que copiar?",
+    "x": 854,
+    "y": 171.5,
+    "w": 336,
+    "h": 97,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 97,
+      "props": {
+       "Título": "O que copiar?"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": true,
+      "enabled": true,
+      "x": 8,
+      "y": 17,
+      "w": 59,
+      "h": 18,
+      "props": {
+       "Rótulo": "Arquivos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": true,
+      "x": 81,
+      "y": 17,
+      "w": 49,
+      "h": 18,
+      "props": {
+       "Rótulo": "Pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": true,
+      "x": 144,
+      "y": 17,
+      "w": 50,
+      "h": 18,
+      "props": {
+       "Rótulo": "Ambos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": true,
+      "x": 8,
+      "y": 35,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Incluir subpastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": true,
+      "x": 8,
+      "y": 53,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Manter estrutura de pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": false,
+      "enabled": true,
+      "x": 8,
+      "y": 71,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Sobrescrever arquivos existentes"
+      }
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "bigbtn",
+    "v": "Normal",
+    "x": 855,
+    "y": 276.5,
+    "w": 336,
+    "h": 30,
+    "props": {
+     "Rótulo": "Enviar"
+    }
+   },
+   {
+    "type": "text",
+    "x": 936.69,
+    "base": 324.5,
+    "runs": [
+     {
+      "t": "4 itens · 26,8 MB → D:\\Backup_2026",
+      "mono": false,
+      "size": 11,
+      "bold": false,
+      "color": "#303030",
+      "under": false
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Andamento",
+    "x": 854,
+    "y": 329.25,
+    "w": 336,
+    "h": 340.75,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 340.75,
+      "props": {
+       "Título": "Andamento"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Pronto para copiar",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 312,
+      "base": 27,
+      "runs": [
+       {
+        "t": "0%",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "prog",
+      "v": "Normal",
+      "x": 8,
+      "y": 34.75,
+      "w": 320,
+      "h": 20,
+      "fill": 0
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 67.75,
+      "runs": [
+       {
+        "t": "0 de 26,8 MB · aguardando envio",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 77.5,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Aguardando",
+      "x": 8,
+      "y": 85.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "projeto_alpha",
+       "Estado": "Aguardando"
+      },
+      "icon": "i-folder",
+      "fill": 0
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Aguardando",
+      "x": 8,
+      "y": 118.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "backup_fotos",
+       "Estado": "Aguardando"
+      },
+      "icon": "i-folder",
+      "fill": 0
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Aguardando",
+      "x": 8,
+      "y": 151.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Estado": "Aguardando"
+      },
+      "icon": "i-video",
+      "fill": 0
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Aguardando",
+      "x": 8,
+      "y": 184.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Estado": "Aguardando"
+      },
+      "icon": "i-exe",
+      "fill": 0
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 301.75,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 172,
+      "y": 309.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Pausar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 253,
+      "y": 309.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Cancelar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de status",
+    "x": 5,
+    "y": 675,
+    "w": 1190,
+    "h": 24,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1,
+      "y": 2,
+      "w": 150,
+      "h": 21,
+      "props": {
+       "Texto": "4 objetos selecionados"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 153,
+      "y": 2,
+      "w": 96,
+      "h": 21,
+      "props": {
+       "Texto": "26,8 MB"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 251,
+      "y": 2,
+      "w": 832,
+      "h": 21,
+      "props": {
+       "Texto": "Destino: D:\\Backup_2026 · 148,2 GB livres"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1085,
+      "y": 2,
+      "w": 104,
+      "h": 21,
+      "props": {
+       "Texto": "Downloads"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "frame",
+  "kind": "window",
+  "name": "02 · Copiando",
+  "x": 0,
+  "y": 0,
+  "w": 1200,
+  "h": 704,
+  "children": [
+   {
+    "type": "inst",
+    "comp": "titlebar",
+    "v": "Ativa",
+    "x": 5,
+    "y": 5,
+    "w": 1190,
+    "h": 22,
+    "props": {
+     "Título": "Copiadora 95 — Copiando 2 de 4 itens…",
+     "Minimizar e maximizar": true
+    },
+    "icon": "i-folder"
+   },
+   {
+    "type": "inst",
+    "comp": "menubar",
+    "x": 5,
+    "y": 27,
+    "w": 1190,
+    "h": 20
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de ferramentas",
+    "x": 5,
+    "y": 47,
+    "w": 1190,
+    "h": 40,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 2,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Voltar"
+      },
+      "icon": "i-back"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 57,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Acima"
+      },
+      "icon": "i-up"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 112,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Atualizar"
+      },
+      "icon": "i-refresh"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 170,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 176,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Nova pasta"
+      },
+      "icon": "i-newfolder"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 234,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 240,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Copiar"
+      },
+      "icon": "i-copy"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Desabilitado",
+      "x": 295,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Colar"
+      },
+      "icon": "i-paste"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 350,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Excluir"
+      },
+      "icon": "i-del"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 408,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 414,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Propriedades"
+      },
+      "icon": "i-props"
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Pastas do computador",
+    "x": 10,
+    "y": 88,
+    "w": 286,
+    "h": 504.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 504.5,
+      "props": {
+       "Título": "Pastas do computador"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Árvore",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 479.5,
+      "children": [
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 5,
+        "w": 262,
+        "h": 19,
+        "pad": 0,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Área de trabalho"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 24,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Meu computador"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 43,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Disco local (C:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 62,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Dados (D:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 81,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-floppy",
+        "props": {
+         "Rótulo": "Disquete 3½ (A:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 100,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-cd",
+        "props": {
+         "Rótulo": "CD-ROM (E:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 119,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Documentos"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 138,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Pasta Pessoal"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": true,
+        "x": 4,
+        "y": 157,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder-open",
+        "props": {
+         "Rótulo": "Downloads"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 176,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Imagens"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 195,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Música"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Mais",
+        "sel": false,
+        "x": 4,
+        "y": 214,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Backups"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 233,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-trash",
+        "props": {
+         "Rótulo": "Lixeira"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Unidades",
+    "x": 10,
+    "y": 593.5,
+    "w": 286,
+    "h": 76.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 76.5,
+      "props": {
+       "Título": "Unidades"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "C: Sistema",
+       "Livre": "82,4 GB livres"
+      },
+      "fill": 106.55
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 44.75,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "D: Dados",
+       "Livre": "148,2 GB livres"
+      },
+      "fill": 59.03
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "crumb",
+    "x": 304,
+    "y": 94,
+    "w": 542,
+    "h": 24,
+    "props": {
+     "Caminho": "C:  ›  Users  ›  sp1d3r  ›",
+     "Pasta atual": "Downloads"
+    },
+    "icon": "i-folder-open"
+   },
+   {
+    "type": "frame",
+    "kind": "sunken",
+    "name": "Lista de arquivos",
+    "x": 304,
+    "y": 125,
+    "w": 542,
+    "h": 352,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 2,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 22,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 42,
+      "y": 2,
+      "w": 205,
+      "h": 20,
+      "props": {
+       "Rótulo": "Nome",
+       "Ordenação": true
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Direita",
+      "x": 247,
+      "y": 2,
+      "w": 70,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tamanho",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 317,
+      "y": 2,
+      "w": 108,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tipo",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 425,
+      "y": 2,
+      "w": 100,
+      "h": 20,
+      "props": {
+       "Rótulo": "Modificado",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 22,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "projeto_alpha",
+       "Tamanho": "3,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "12/11/2026 14:02"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 43,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "backup_fotos",
+       "Tamanho": "1,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "09/11/2026 20:15"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": true,
+      "on": true,
+      "x": 2,
+      "y": 64,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Tamanho": "18,4 MB",
+       "Tipo": "Vídeo MP4",
+       "Modificado": "21/11/2026 09:42"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 85,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "relatorio_final.docx",
+       "Tamanho": "248 KB",
+       "Tipo": "Documento do Word",
+       "Modificado": "20/11/2026 16:31"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 106,
+      "w": 523,
+      "h": 21,
+      "icon": "i-xls",
+      "props": {
+       "Nome": "planilha_custos.xlsx",
+       "Tamanho": "96 KB",
+       "Tipo": "Planilha do Excel",
+       "Modificado": "18/11/2026 11:08"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 127,
+      "w": 523,
+      "h": 21,
+      "icon": "i-exe",
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Tamanho": "4,2 MB",
+       "Tipo": "Aplicativo",
+       "Modificado": "01/11/2026 22:47"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 148,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "notas.txt",
+       "Tamanho": "2 KB",
+       "Tipo": "Documento de texto",
+       "Modificado": "22/11/2026 08:19"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 169,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "apresentacao.mkv",
+       "Tamanho": "62,7 MB",
+       "Tipo": "Vídeo MKV",
+       "Modificado": "05/11/2026 19:03"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 190,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "contrato_2026.pdf",
+       "Tamanho": "1,4 MB",
+       "Tipo": "Documento PDF",
+       "Modificado": "03/11/2026 10:55"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 211,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "logo_final.png",
+       "Tamanho": "512 KB",
+       "Tipo": "Imagem PNG",
+       "Modificado": "28/10/2026 17:20"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 232,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "script_backup.sh",
+       "Tamanho": "6 KB",
+       "Tipo": "Script Shell",
+       "Modificado": "27/10/2026 23:12"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 253,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "rascunhos",
+       "Tamanho": "—",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "19/10/2026 07:40"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "vscroll",
+      "x": 525,
+      "y": 2,
+      "w": 15,
+      "h": 348
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Registro",
+    "x": 304,
+    "y": 478,
+    "w": 542,
+    "h": 192,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 542,
+      "h": 192,
+      "props": {
+       "Título": "Registro"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Registro",
+      "x": 8,
+      "y": 17,
+      "w": 526,
+      "h": 167,
+      "children": [
+       {
+        "type": "text",
+        "x": 8,
+        "base": 16,
+        "runs": [
+         {
+          "t": "[22:14:03]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Enviando 4 item(ns)...",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 30,
+        "runs": [
+         {
+          "t": "[22:14:03]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " projeto_alpha -> OK (3,1 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 44,
+        "runs": [
+         {
+          "t": "[22:14:04]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " backup_fotos -> OK (1,1 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 58,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " video_tutorial.mp4 -> copiando 74%",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 72,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " video_tutorial.mp4 13,6 / 18,4 MB",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 86,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " buffer 512 KB | 24,6 MB/s",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 100,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " restam 00:00:07",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 114,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " próximo: instalador_setup.exe",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Local de destino",
+    "x": 854,
+    "y": 88,
+    "w": 336,
+    "h": 82.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 82.5,
+      "props": {
+       "Título": "Local de destino"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Copiar para:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "field",
+      "v": "Combo",
+      "x": 8,
+      "y": 34.25,
+      "w": 222,
+      "h": 22,
+      "props": {
+       "Valor": "D:\\Backup_2026\\"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 236,
+      "y": 33.75,
+      "w": 92,
+      "h": 23,
+      "props": {
+       "Rótulo": "Navegar…",
+       "Mostrar ícone": true
+      },
+      "icon": "i-search"
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 70.75,
+      "runs": [
+       {
+        "t": "148,2 GB livres · pasta criada",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · O que copiar?",
+    "x": 854,
+    "y": 171.5,
+    "w": 336,
+    "h": 97,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 97,
+      "props": {
+       "Título": "O que copiar?"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 17,
+      "w": 59,
+      "h": 18,
+      "props": {
+       "Rótulo": "Arquivos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": false,
+      "x": 81,
+      "y": 17,
+      "w": 49,
+      "h": 18,
+      "props": {
+       "Rótulo": "Pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": false,
+      "x": 144,
+      "y": 17,
+      "w": 50,
+      "h": 18,
+      "props": {
+       "Rótulo": "Ambos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 35,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Incluir subpastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 53,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Manter estrutura de pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": false,
+      "enabled": false,
+      "x": 8,
+      "y": 71,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Sobrescrever arquivos existentes"
+      }
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "bigbtn",
+    "v": "Desabilitado",
+    "x": 854,
+    "y": 275.5,
+    "w": 336,
+    "h": 30,
+    "props": {
+     "Rótulo": "Enviar"
+    }
+   },
+   {
+    "type": "text",
+    "x": 950.45,
+    "base": 322.5,
+    "runs": [
+     {
+      "t": "transferência em andamento…",
+      "mono": false,
+      "size": 11,
+      "bold": false,
+      "color": "#303030",
+      "under": false
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Andamento",
+    "x": 854,
+    "y": 327.25,
+    "w": 336,
+    "h": 342.75,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 342.75,
+      "props": {
+       "Título": "Andamento"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Copiando ",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": "video_tutorial.mp4",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 305,
+      "base": 27,
+      "runs": [
+       {
+        "t": "66%",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "prog",
+      "v": "Normal",
+      "x": 8,
+      "y": 34.75,
+      "w": 320,
+      "h": 20,
+      "fill": 205.91
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 67.75,
+      "runs": [
+       {
+        "t": "17,8 MB de 26,8 MB · 24,6 MB/s · restam 00:00:07",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 77.5,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 85.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "projeto_alpha",
+       "Estado": "Concluído"
+      },
+      "icon": "i-folder",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 118.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "backup_fotos",
+       "Estado": "Concluído"
+      },
+      "icon": "i-folder",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Copiando",
+      "x": 8,
+      "y": 151.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Estado": "74%"
+      },
+      "icon": "i-video",
+      "fill": 213.11
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Aguardando",
+      "x": 8,
+      "y": 184.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Estado": "Aguardando"
+      },
+      "icon": "i-exe",
+      "fill": 0
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 232,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 250,
+      "runs": [
+       {
+        "t": "Velocidade (últimos 60 s)",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "spark",
+      "x": 8,
+      "y": 253.75,
+      "w": 320,
+      "h": 44,
+      "vb": [
+       290,
+       44
+      ],
+      "paths": [
+       {
+        "d": "M0 11h290M0 22h290M0 33h290M58 0v44M116 0v44M174 0v44M232 0v44",
+        "fill": null,
+        "stroke": "#c0c0c0",
+        "sw": "1",
+        "opacity": null
+       },
+       {
+        "d": "M0 34 L14 30 L28 33 L42 24 L56 27 L70 18 L84 22 L98 12 L112 16 L126 8 L140 14 L154 10 L168 20 L182 16 L196 22 L210 12 L224 18 L238 14 L252 20 L266 16 L280 24 L290 21",
+        "fill": "none",
+        "stroke": "#008000",
+        "sw": "2",
+        "opacity": null
+       },
+       {
+        "d": "M0 34 L14 30 L28 33 L42 24 L56 27 L70 18 L84 22 L98 12 L112 16 L126 8 L140 14 L154 10 L168 20 L182 16 L196 22 L210 12 L224 18 L238 14 L252 20 L266 16 L280 24 L290 21 L290 44 L0 44 Z",
+        "fill": "#008000",
+        "stroke": null,
+        "sw": null,
+        "opacity": ".15"
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 303.75,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 172,
+      "y": 311.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Pausar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 253,
+      "y": 311.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Cancelar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de status",
+    "x": 5,
+    "y": 675,
+    "w": 1190,
+    "h": 24,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1,
+      "y": 2,
+      "w": 150,
+      "h": 21,
+      "props": {
+       "Texto": "Copiando 2 de 4 itens"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 153,
+      "y": 2,
+      "w": 110,
+      "h": 21,
+      "props": {
+       "Texto": "24,6 MB/s"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 265,
+      "y": 2,
+      "w": 818,
+      "h": 21,
+      "props": {
+       "Texto": "Para: D:\\Backup_2026 · restam 00:00:07"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1085,
+      "y": 2,
+      "w": 104,
+      "h": 21,
+      "props": {
+       "Texto": "66%"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "frame",
+  "kind": "window",
+  "name": "03 · Concluído",
+  "x": 0,
+  "y": 0,
+  "w": 1200,
+  "h": 704,
+  "children": [
+   {
+    "type": "inst",
+    "comp": "titlebar",
+    "v": "Inativa",
+    "x": 5,
+    "y": 5,
+    "w": 1190,
+    "h": 22,
+    "props": {
+     "Título": "Copiadora 95 — C:\\Users\\sp1d3r\\Downloads",
+     "Minimizar e maximizar": true
+    },
+    "icon": "i-folder"
+   },
+   {
+    "type": "inst",
+    "comp": "menubar",
+    "x": 5,
+    "y": 27,
+    "w": 1190,
+    "h": 20
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de ferramentas",
+    "x": 5,
+    "y": 47,
+    "w": 1190,
+    "h": 40,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 2,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Voltar"
+      },
+      "icon": "i-back"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 57,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Acima"
+      },
+      "icon": "i-up"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 112,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Atualizar"
+      },
+      "icon": "i-refresh"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 170,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 176,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Nova pasta"
+      },
+      "icon": "i-newfolder"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 234,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 240,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Copiar"
+      },
+      "icon": "i-copy"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Desabilitado",
+      "x": 295,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Colar"
+      },
+      "icon": "i-paste"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 350,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Excluir"
+      },
+      "icon": "i-del"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 408,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 414,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Propriedades"
+      },
+      "icon": "i-props"
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Pastas do computador",
+    "x": 10,
+    "y": 88,
+    "w": 286,
+    "h": 504.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 504.5,
+      "props": {
+       "Título": "Pastas do computador"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Árvore",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 479.5,
+      "children": [
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 5,
+        "w": 262,
+        "h": 19,
+        "pad": 0,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Área de trabalho"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 24,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Meu computador"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 43,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Disco local (C:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": true,
+        "x": 4,
+        "y": 62,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Dados (D:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 81,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-floppy",
+        "props": {
+         "Rótulo": "Disquete 3½ (A:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 100,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-cd",
+        "props": {
+         "Rótulo": "CD-ROM (E:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 119,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Documentos"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 138,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Pasta Pessoal"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 157,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Downloads"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 176,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Imagens"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Mais",
+        "sel": false,
+        "x": 4,
+        "y": 195,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Backups"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 214,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-trash",
+        "props": {
+         "Rótulo": "Lixeira"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Unidades",
+    "x": 10,
+    "y": 593.5,
+    "w": 286,
+    "h": 76.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 76.5,
+      "props": {
+       "Título": "Unidades"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "C: Sistema",
+       "Livre": "82,4 GB livres"
+      },
+      "fill": 106.55
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 44.75,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "D: Dados",
+       "Livre": "121,4 GB livres"
+      },
+      "fill": 63.36
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "crumb",
+    "x": 304,
+    "y": 94,
+    "w": 542,
+    "h": 24,
+    "props": {
+     "Caminho": "D:  ›",
+     "Pasta atual": "Backup_2026"
+    },
+    "icon": "i-folder-open"
+   },
+   {
+    "type": "frame",
+    "kind": "sunken",
+    "name": "Lista de arquivos",
+    "x": 304,
+    "y": 125,
+    "w": 542,
+    "h": 352,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 2,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 22,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 42,
+      "y": 2,
+      "w": 205,
+      "h": 20,
+      "props": {
+       "Rótulo": "Nome",
+       "Ordenação": true
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Direita",
+      "x": 247,
+      "y": 2,
+      "w": 70,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tamanho",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 317,
+      "y": 2,
+      "w": 108,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tipo",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 425,
+      "y": 2,
+      "w": 100,
+      "h": 20,
+      "props": {
+       "Rótulo": "Modificado",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 22,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "projeto_alpha",
+       "Tamanho": "3,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "22/11/2026 22:14"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 43,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "backup_fotos",
+       "Tamanho": "1,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "22/11/2026 22:14"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 64,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Tamanho": "18,4 MB",
+       "Tipo": "Vídeo MP4",
+       "Modificado": "22/11/2026 22:14"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 85,
+      "w": 523,
+      "h": 21,
+      "icon": "i-exe",
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Tamanho": "4,2 MB",
+       "Tipo": "Aplicativo",
+       "Modificado": "22/11/2026 22:14"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "vscroll",
+      "x": 525,
+      "y": 2,
+      "w": 15,
+      "h": 348
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Registro",
+    "x": 304,
+    "y": 478,
+    "w": 542,
+    "h": 192,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 542,
+      "h": 192,
+      "props": {
+       "Título": "Registro"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Registro",
+      "x": 8,
+      "y": 17,
+      "w": 526,
+      "h": 167,
+      "children": [
+       {
+        "type": "text",
+        "x": 8,
+        "base": 16,
+        "runs": [
+         {
+          "t": "[22:14:03]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Enviando 4 item(ns)...",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 30,
+        "runs": [
+         {
+          "t": "[22:14:04]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " projeto_alpha -> OK (3,1 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 44,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " backup_fotos -> OK (1,1 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 58,
+        "runs": [
+         {
+          "t": "[22:14:11]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " video_tutorial.mp4 -> OK (18,4 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 72,
+        "runs": [
+         {
+          "t": "[22:14:14]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " instalador_setup.exe -> OK (4,2 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 86,
+        "runs": [
+         {
+          "t": "[22:14:14]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Concluído: 4 copiados, 0 erros.",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 100,
+        "runs": [
+         {
+          "t": "[22:14:14]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Espaço restante no destino: 121,4 GB",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Local de destino",
+    "x": 854,
+    "y": 88,
+    "w": 336,
+    "h": 82.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 82.5,
+      "props": {
+       "Título": "Local de destino"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Copiar para:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "field",
+      "v": "Combo",
+      "x": 8,
+      "y": 34.25,
+      "w": 222,
+      "h": 22,
+      "props": {
+       "Valor": "D:\\Backup_2026\\"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 236,
+      "y": 33.75,
+      "w": 92,
+      "h": 23,
+      "props": {
+       "Rótulo": "Navegar…",
+       "Mostrar ícone": true
+      },
+      "icon": "i-search"
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 70.75,
+      "runs": [
+       {
+        "t": "121,4 GB livres · pasta criada",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · O que copiar?",
+    "x": 854,
+    "y": 171.5,
+    "w": 336,
+    "h": 97,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 97,
+      "props": {
+       "Título": "O que copiar?"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 17,
+      "w": 59,
+      "h": 18,
+      "props": {
+       "Rótulo": "Arquivos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": false,
+      "x": 81,
+      "y": 17,
+      "w": 49,
+      "h": 18,
+      "props": {
+       "Rótulo": "Pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": false,
+      "x": 144,
+      "y": 17,
+      "w": 50,
+      "h": 18,
+      "props": {
+       "Rótulo": "Ambos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 35,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Incluir subpastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 53,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Manter estrutura de pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": false,
+      "enabled": false,
+      "x": 8,
+      "y": 71,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Sobrescrever arquivos existentes"
+      }
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "bigbtn",
+    "v": "Desabilitado",
+    "x": 854,
+    "y": 275.5,
+    "w": 336,
+    "h": 30,
+    "props": {
+     "Rótulo": "Enviar"
+    }
+   },
+   {
+    "type": "text",
+    "x": 962.19,
+    "base": 322.5,
+    "runs": [
+     {
+      "t": "4 itens · 26,8 MB copiados",
+      "mono": false,
+      "size": 11,
+      "bold": false,
+      "color": "#303030",
+      "under": false
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Andamento",
+    "x": 854,
+    "y": 327.25,
+    "w": 336,
+    "h": 342.75,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 342.75,
+      "props": {
+       "Título": "Andamento"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Cópia concluída",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 300,
+      "base": 27,
+      "runs": [
+       {
+        "t": "100%",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "prog",
+      "v": "Normal",
+      "x": 8,
+      "y": 34.75,
+      "w": 320,
+      "h": 20,
+      "fill": 312
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 67.75,
+      "runs": [
+       {
+        "t": "26,8 MB em 00:00:11 · 2,4 MB/s · 0 erros",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 77.5,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 85.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "projeto_alpha",
+       "Estado": "Concluído"
+      },
+      "icon": "i-folder",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 118.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "backup_fotos",
+       "Estado": "Concluído"
+      },
+      "icon": "i-folder",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 151.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Estado": "Concluído"
+      },
+      "icon": "i-video",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 184.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Estado": "Concluído"
+      },
+      "icon": "i-exe",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 303.75,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 172,
+      "y": 311.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Pausar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 253,
+      "y": 311.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Limpar fila",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de status",
+    "x": 5,
+    "y": 675,
+    "w": 1190,
+    "h": 24,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1,
+      "y": 2,
+      "w": 150,
+      "h": 21,
+      "props": {
+       "Texto": "Cópia concluída"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 153,
+      "y": 2,
+      "w": 110,
+      "h": 21,
+      "props": {
+       "Texto": "0 erros"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 265,
+      "y": 2,
+      "w": 818,
+      "h": 21,
+      "props": {
+       "Texto": "D:\\Backup_2026 · 26,8 MB copiados"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1085,
+      "y": 2,
+      "w": 104,
+      "h": 21,
+      "props": {
+       "Texto": "100%"
+      }
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "dialog",
+    "name": "Diálogo · Cópia concluída",
+    "x": 370,
+    "y": 264,
+    "w": 460,
+    "h": 187.63,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "titlebar",
+      "v": "Ativa",
+      "x": 5,
+      "y": 5,
+      "w": 450,
+      "h": 22,
+      "props": {
+       "Título": "Cópia concluída",
+       "Minimizar e maximizar": false
+      },
+      "icon": "i-info16"
+     },
+     {
+      "type": "icon",
+      "icon": "i-info32",
+      "x": 17,
+      "y": 39,
+      "w": 32,
+      "h": 32,
+      "opacity": 1
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 51,
+      "runs": [
+       {
+        "t": "Cópia concluída com êxito",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 71.75,
+      "runs": [
+       {
+        "t": "26,8 MB",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": " copiados para ",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": "D:\\Backup_2026",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": " em 00:00:11 (2,4 MB/s).",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 90.69,
+      "runs": [
+       {
+        "t": "Origem: C:\\Users\\sp1d3r\\Downloads",
+        "mono": false,
+        "size": 10,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 105.19,
+      "runs": [
+       {
+        "t": "4 itens copiados · 0 erros · 0 ignorados",
+        "mono": false,
+        "size": 10,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 128.69,
+      "runs": [
+       {
+        "t": "Deseja abrir a pasta de destino?",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Padrão",
+      "x": 287.02,
+      "y": 147.63,
+      "w": 79.98,
+      "h": 25,
+      "props": {
+       "Rótulo": "Abrir destino",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 373,
+      "y": 147.63,
+      "w": 72,
+      "h": 23,
+      "props": {
+       "Rótulo": "Fechar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "frame",
+  "kind": "window",
+  "name": "04 · Escolher local de destino",
+  "x": 0,
+  "y": 0,
+  "w": 1200,
+  "h": 704,
+  "children": [
+   {
+    "type": "inst",
+    "comp": "titlebar",
+    "v": "Inativa",
+    "x": 5,
+    "y": 5,
+    "w": 1190,
+    "h": 22,
+    "props": {
+     "Título": "Copiadora 95 — C:\\Users\\sp1d3r\\Downloads",
+     "Minimizar e maximizar": true
+    },
+    "icon": "i-folder"
+   },
+   {
+    "type": "inst",
+    "comp": "menubar",
+    "x": 5,
+    "y": 27,
+    "w": 1190,
+    "h": 20
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de ferramentas",
+    "x": 5,
+    "y": 47,
+    "w": 1190,
+    "h": 40,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 2,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Voltar"
+      },
+      "icon": "i-back"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 57,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Acima"
+      },
+      "icon": "i-up"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 112,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Atualizar"
+      },
+      "icon": "i-refresh"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 170,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 176,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Nova pasta"
+      },
+      "icon": "i-newfolder"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 234,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 240,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Copiar"
+      },
+      "icon": "i-copy"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Desabilitado",
+      "x": 295,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Colar"
+      },
+      "icon": "i-paste"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 350,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Excluir"
+      },
+      "icon": "i-del"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 408,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 414,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Propriedades"
+      },
+      "icon": "i-props"
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Pastas do computador",
+    "x": 10,
+    "y": 88,
+    "w": 286,
+    "h": 504.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 504.5,
+      "props": {
+       "Título": "Pastas do computador"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Árvore",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 479.5,
+      "children": [
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 5,
+        "w": 262,
+        "h": 19,
+        "pad": 0,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Área de trabalho"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 24,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Meu computador"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 43,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Disco local (C:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 62,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Dados (D:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 81,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-floppy",
+        "props": {
+         "Rótulo": "Disquete 3½ (A:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 100,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-cd",
+        "props": {
+         "Rótulo": "CD-ROM (E:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 119,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Documentos"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 138,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Pasta Pessoal"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": true,
+        "x": 4,
+        "y": 157,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder-open",
+        "props": {
+         "Rótulo": "Downloads"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 176,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Imagens"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Mais",
+        "sel": false,
+        "x": 4,
+        "y": 195,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Backups"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 214,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-trash",
+        "props": {
+         "Rótulo": "Lixeira"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Unidades",
+    "x": 10,
+    "y": 593.5,
+    "w": 286,
+    "h": 76.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 76.5,
+      "props": {
+       "Título": "Unidades"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "C: Sistema",
+       "Livre": "82,4 GB livres"
+      },
+      "fill": 106.55
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 44.75,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "D: Dados",
+       "Livre": "148,2 GB livres"
+      },
+      "fill": 59.03
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "crumb",
+    "x": 304,
+    "y": 94,
+    "w": 542,
+    "h": 24,
+    "props": {
+     "Caminho": "C:  ›  Users  ›  sp1d3r  ›",
+     "Pasta atual": "Downloads"
+    },
+    "icon": "i-folder-open"
+   },
+   {
+    "type": "frame",
+    "kind": "sunken",
+    "name": "Lista de arquivos",
+    "x": 304,
+    "y": 125,
+    "w": 542,
+    "h": 352,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 2,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 22,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 42,
+      "y": 2,
+      "w": 205,
+      "h": 20,
+      "props": {
+       "Rótulo": "Nome",
+       "Ordenação": true
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Direita",
+      "x": 247,
+      "y": 2,
+      "w": 70,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tamanho",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 317,
+      "y": 2,
+      "w": 108,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tipo",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 425,
+      "y": 2,
+      "w": 100,
+      "h": 20,
+      "props": {
+       "Rótulo": "Modificado",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 22,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "projeto_alpha",
+       "Tamanho": "3,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "12/11/2026 14:02"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 43,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "backup_fotos",
+       "Tamanho": "1,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "09/11/2026 20:15"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 64,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Tamanho": "18,4 MB",
+       "Tipo": "Vídeo MP4",
+       "Modificado": "21/11/2026 09:42"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 85,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "relatorio_final.docx",
+       "Tamanho": "248 KB",
+       "Tipo": "Documento do Word",
+       "Modificado": "20/11/2026 16:31"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 106,
+      "w": 523,
+      "h": 21,
+      "icon": "i-xls",
+      "props": {
+       "Nome": "planilha_custos.xlsx",
+       "Tamanho": "96 KB",
+       "Tipo": "Planilha do Excel",
+       "Modificado": "18/11/2026 11:08"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 127,
+      "w": 523,
+      "h": 21,
+      "icon": "i-exe",
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Tamanho": "4,2 MB",
+       "Tipo": "Aplicativo",
+       "Modificado": "01/11/2026 22:47"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 148,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "notas.txt",
+       "Tamanho": "2 KB",
+       "Tipo": "Documento de texto",
+       "Modificado": "22/11/2026 08:19"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 169,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "apresentacao.mkv",
+       "Tamanho": "62,7 MB",
+       "Tipo": "Vídeo MKV",
+       "Modificado": "05/11/2026 19:03"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "vscroll",
+      "x": 525,
+      "y": 2,
+      "w": 15,
+      "h": 348
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Registro",
+    "x": 304,
+    "y": 478,
+    "w": 542,
+    "h": 192,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 542,
+      "h": 192,
+      "props": {
+       "Título": "Registro"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Registro",
+      "x": 8,
+      "y": 17,
+      "w": 526,
+      "h": 167,
+      "children": [
+       {
+        "type": "text",
+        "x": 8,
+        "base": 16,
+        "runs": [
+         {
+          "t": "[22:15:08]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Abrindo \"Procurar pasta\"...",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 30,
+        "runs": [
+         {
+          "t": "[22:15:10]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Navegando em D:\\",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 44,
+        "runs": [
+         {
+          "t": "[22:15:12]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Pasta selecionada: D:\\Backup_2026",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 58,
+        "runs": [
+         {
+          "t": "[22:15:12]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " 148,2 GB livres no destino",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 72,
+        "runs": [
+         {
+          "t": "[22:15:12]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " A pasta será criada ao enviar.",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 86,
+        "runs": [
+         {
+          "t": "[22:15:12]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Aguardando confirmação (OK).",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Local de destino",
+    "x": 854,
+    "y": 88,
+    "w": 336,
+    "h": 82.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 82.5,
+      "props": {
+       "Título": "Local de destino"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Copiar para:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "field",
+      "v": "Combo",
+      "x": 8,
+      "y": 34.25,
+      "w": 222,
+      "h": 22,
+      "props": {
+       "Valor": "D:\\"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Pressionado",
+      "x": 236,
+      "y": 33.75,
+      "w": 92,
+      "h": 23,
+      "props": {
+       "Rótulo": "Navegar…",
+       "Mostrar ícone": true
+      },
+      "icon": "i-search"
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 70.75,
+      "runs": [
+       {
+        "t": "148,2 GB livres em D:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · O que copiar?",
+    "x": 854,
+    "y": 171.5,
+    "w": 336,
+    "h": 97,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 97,
+      "props": {
+       "Título": "O que copiar?"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": true,
+      "enabled": true,
+      "x": 8,
+      "y": 17,
+      "w": 59,
+      "h": 18,
+      "props": {
+       "Rótulo": "Arquivos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": true,
+      "x": 81,
+      "y": 17,
+      "w": 49,
+      "h": 18,
+      "props": {
+       "Rótulo": "Pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": true,
+      "x": 144,
+      "y": 17,
+      "w": 50,
+      "h": 18,
+      "props": {
+       "Rótulo": "Ambos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": true,
+      "x": 8,
+      "y": 35,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Incluir subpastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": true,
+      "x": 8,
+      "y": 53,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Manter estrutura de pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": false,
+      "enabled": true,
+      "x": 8,
+      "y": 71,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Sobrescrever arquivos existentes"
+      }
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "bigbtn",
+    "v": "Normal",
+    "x": 855,
+    "y": 276.5,
+    "w": 336,
+    "h": 30,
+    "props": {
+     "Rótulo": "Enviar"
+    }
+   },
+   {
+    "type": "text",
+    "x": 960.52,
+    "base": 324.5,
+    "runs": [
+     {
+      "t": "escolha a pasta de destino",
+      "mono": false,
+      "size": 11,
+      "bold": false,
+      "color": "#303030",
+      "under": false
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Andamento",
+    "x": 854,
+    "y": 329.25,
+    "w": 336,
+    "h": 340.75,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 340.75,
+      "props": {
+       "Título": "Andamento"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Pronto para copiar",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 312,
+      "base": 27,
+      "runs": [
+       {
+        "t": "0%",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "prog",
+      "v": "Normal",
+      "x": 8,
+      "y": 34.75,
+      "w": 320,
+      "h": 20,
+      "fill": 0
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 67.75,
+      "runs": [
+       {
+        "t": "0 itens na fila",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 77.5,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "icon",
+      "icon": "i-folder-open",
+      "x": 144,
+      "y": 148.88,
+      "w": 48,
+      "h": 48,
+      "opacity": 0.45
+     },
+     {
+      "type": "text",
+      "x": 113.95,
+      "base": 214.88,
+      "runs": [
+       {
+        "t": "Nenhuma transferência",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 133.5,
+      "base": 228.63,
+      "runs": [
+       {
+        "t": "em andamento",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 301.75,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 172,
+      "y": 309.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Pausar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 253,
+      "y": 309.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Cancelar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de status",
+    "x": 5,
+    "y": 675,
+    "w": 1190,
+    "h": 24,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1,
+      "y": 2,
+      "w": 150,
+      "h": 21,
+      "props": {
+       "Texto": "Pronto"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 153,
+      "y": 2,
+      "w": 96,
+      "h": 21,
+      "props": {
+       "Texto": "0 itens"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 251,
+      "y": 2,
+      "w": 832,
+      "h": 21,
+      "props": {
+       "Texto": "Destino não definido"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1085,
+      "y": 2,
+      "w": 104,
+      "h": 21,
+      "props": {
+       "Texto": "Downloads"
+      }
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "dialog",
+    "name": "Diálogo · Procurar pasta",
+    "x": 320,
+    "y": 84,
+    "w": 560,
+    "h": 380,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "titlebar",
+      "v": "Ativa",
+      "x": 5,
+      "y": 5,
+      "w": 550,
+      "h": 22,
+      "props": {
+       "Título": "Procurar pasta",
+       "Minimizar e maximizar": false
+      },
+      "icon": "i-folder"
+     },
+     {
+      "type": "text",
+      "x": 17,
+      "base": 49,
+      "runs": [
+       {
+        "t": "Selecione a pasta de destino:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "field",
+      "v": "Combo",
+      "x": 17,
+      "y": 61.25,
+      "w": 424,
+      "h": 22,
+      "props": {
+       "Valor": "D:\\Backup_2026"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 447,
+      "y": 60.75,
+      "w": 96,
+      "h": 23,
+      "props": {
+       "Rótulo": "Nova pasta",
+       "Mostrar ícone": true
+      },
+      "icon": "i-newfolder"
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Árvore",
+      "x": 17,
+      "y": 91.75,
+      "w": 526,
+      "h": 216.5,
+      "children": [
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 5,
+        "w": 518,
+        "h": 19,
+        "pad": 0,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Meu computador"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 24,
+        "w": 518,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Disco local (C:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 43,
+        "w": 518,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Arquivos de programas"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 62,
+        "w": 518,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Users"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 81,
+        "w": 518,
+        "h": 19,
+        "pad": 45,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "sp1d3r"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 100,
+        "w": 518,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Dados (D:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": true,
+        "x": 4,
+        "y": 119,
+        "w": 518,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder-open",
+        "props": {
+         "Rótulo": "Backup_2026"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 138,
+        "w": 518,
+        "h": 19,
+        "pad": 45,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "fotos_2025"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 157,
+        "w": 518,
+        "h": 19,
+        "pad": 45,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "documentos"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 176,
+        "w": 518,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Filmes"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 195,
+        "w": 518,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-floppy",
+        "props": {
+         "Rótulo": "Disquete 3½ (A:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 214,
+        "w": 518,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-cd",
+        "props": {
+         "Rótulo": "CD-ROM (E:)"
+        }
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 17,
+      "base": 326.25,
+      "runs": [
+       {
+        "t": "Pasta: ",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       },
+       {
+        "t": "D:\\Backup_2026",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#303030",
+        "under": false
+       },
+       {
+        "t": " · 148,2 GB livres",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Padrão",
+      "x": 369,
+      "y": 340,
+      "w": 86,
+      "h": 25,
+      "props": {
+       "Rótulo": "OK",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 461,
+      "y": 340,
+      "w": 84,
+      "h": 23,
+      "props": {
+       "Rótulo": "Cancelar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "type": "frame",
+  "kind": "window",
+  "name": "05 · Erro de cópia",
+  "x": 0,
+  "y": 0,
+  "w": 1200,
+  "h": 704,
+  "children": [
+   {
+    "type": "inst",
+    "comp": "titlebar",
+    "v": "Inativa",
+    "x": 5,
+    "y": 5,
+    "w": 1190,
+    "h": 22,
+    "props": {
+     "Título": "Copiadora 95 — Erro durante a cópia",
+     "Minimizar e maximizar": true
+    },
+    "icon": "i-folder"
+   },
+   {
+    "type": "inst",
+    "comp": "menubar",
+    "x": 5,
+    "y": 27,
+    "w": 1190,
+    "h": 20
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de ferramentas",
+    "x": 5,
+    "y": 47,
+    "w": 1190,
+    "h": 40,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 2,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Voltar"
+      },
+      "icon": "i-back"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 57,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Acima"
+      },
+      "icon": "i-up"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 112,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Atualizar"
+      },
+      "icon": "i-refresh"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 170,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 176,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Nova pasta"
+      },
+      "icon": "i-newfolder"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 234,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 240,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Copiar"
+      },
+      "icon": "i-copy"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Desabilitado",
+      "x": 295,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Colar"
+      },
+      "icon": "i-paste"
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 350,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Excluir"
+      },
+      "icon": "i-del"
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Vertical",
+      "x": 408,
+      "y": 5,
+      "w": 2,
+      "h": 34
+     },
+     {
+      "type": "inst",
+      "comp": "tool",
+      "v": "Normal",
+      "x": 414,
+      "y": 3,
+      "w": 54,
+      "h": 33,
+      "props": {
+       "Rótulo": "Propriedades"
+      },
+      "icon": "i-props"
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Pastas do computador",
+    "x": 10,
+    "y": 88,
+    "w": 286,
+    "h": 504.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 504.5,
+      "props": {
+       "Título": "Pastas do computador"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Árvore",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 479.5,
+      "children": [
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 5,
+        "w": 262,
+        "h": 19,
+        "pad": 0,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Área de trabalho"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 24,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-pc",
+        "props": {
+         "Rótulo": "Meu computador"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 43,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Disco local (C:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 62,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-drive",
+        "props": {
+         "Rótulo": "Dados (D:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 81,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-floppy",
+        "props": {
+         "Rótulo": "Disquete 3½ (A:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 100,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-cd",
+        "props": {
+         "Rótulo": "CD-ROM (E:)"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Menos",
+        "sel": false,
+        "x": 4,
+        "y": 119,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Documentos"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 138,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Pasta Pessoal"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": true,
+        "x": 4,
+        "y": 157,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder-open",
+        "props": {
+         "Rótulo": "Downloads"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 176,
+        "w": 262,
+        "h": 19,
+        "pad": 30,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Imagens"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Mais",
+        "sel": false,
+        "x": 4,
+        "y": 195,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-folder",
+        "props": {
+         "Rótulo": "Backups"
+        }
+       },
+       {
+        "type": "inst",
+        "comp": "trow",
+        "exp": "Nenhum",
+        "sel": false,
+        "x": 4,
+        "y": 214,
+        "w": 262,
+        "h": 19,
+        "pad": 15,
+        "icon": "i-trash",
+        "props": {
+         "Rótulo": "Lixeira"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Unidades",
+    "x": 10,
+    "y": 593.5,
+    "w": 286,
+    "h": 76.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 286,
+      "h": 76.5,
+      "props": {
+       "Título": "Unidades"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 17,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "C: Sistema",
+       "Livre": "82,4 GB livres"
+      },
+      "fill": 106.55
+     },
+     {
+      "type": "inst",
+      "comp": "gauge",
+      "x": 8,
+      "y": 44.75,
+      "w": 270,
+      "h": 23.75,
+      "props": {
+       "Rótulo": "D: Dados",
+       "Livre": "148,2 GB livres"
+      },
+      "fill": 59.03
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "crumb",
+    "x": 304,
+    "y": 94,
+    "w": 542,
+    "h": 24,
+    "props": {
+     "Caminho": "C:  ›  Users  ›  sp1d3r  ›",
+     "Pasta atual": "Downloads"
+    },
+    "icon": "i-folder-open"
+   },
+   {
+    "type": "frame",
+    "kind": "sunken",
+    "name": "Lista de arquivos",
+    "x": 304,
+    "y": 125,
+    "w": 542,
+    "h": 352,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 2,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 22,
+      "y": 2,
+      "w": 20,
+      "h": 20,
+      "props": {
+       "Rótulo": "",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 42,
+      "y": 2,
+      "w": 205,
+      "h": 20,
+      "props": {
+       "Rótulo": "Nome",
+       "Ordenação": true
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Direita",
+      "x": 247,
+      "y": 2,
+      "w": 70,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tamanho",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 317,
+      "y": 2,
+      "w": 108,
+      "h": 20,
+      "props": {
+       "Rótulo": "Tipo",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "th",
+      "v": "Esquerda",
+      "x": 425,
+      "y": 2,
+      "w": 100,
+      "h": 20,
+      "props": {
+       "Rótulo": "Modificado",
+       "Ordenação": false
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 22,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "projeto_alpha",
+       "Tamanho": "3,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "12/11/2026 14:02"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 43,
+      "w": 523,
+      "h": 21,
+      "icon": "i-folder",
+      "props": {
+       "Nome": "backup_fotos",
+       "Tamanho": "1,1 MB",
+       "Tipo": "Tipo de pasta",
+       "Modificado": "09/11/2026 20:15"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": true,
+      "on": true,
+      "x": 2,
+      "y": 64,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Tamanho": "18,4 MB",
+       "Tipo": "Vídeo MP4",
+       "Modificado": "21/11/2026 09:42"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 85,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "relatorio_final.docx",
+       "Tamanho": "248 KB",
+       "Tipo": "Documento do Word",
+       "Modificado": "20/11/2026 16:31"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 106,
+      "w": 523,
+      "h": 21,
+      "icon": "i-xls",
+      "props": {
+       "Nome": "planilha_custos.xlsx",
+       "Tamanho": "96 KB",
+       "Tipo": "Planilha do Excel",
+       "Modificado": "18/11/2026 11:08"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": true,
+      "x": 2,
+      "y": 127,
+      "w": 523,
+      "h": 21,
+      "icon": "i-exe",
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Tamanho": "4,2 MB",
+       "Tipo": "Aplicativo",
+       "Modificado": "01/11/2026 22:47"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 148,
+      "w": 523,
+      "h": 21,
+      "icon": "i-doc",
+      "props": {
+       "Nome": "notas.txt",
+       "Tamanho": "2 KB",
+       "Tipo": "Documento de texto",
+       "Modificado": "22/11/2026 08:19"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "frow",
+      "sel": false,
+      "on": false,
+      "x": 2,
+      "y": 169,
+      "w": 523,
+      "h": 21,
+      "icon": "i-video",
+      "props": {
+       "Nome": "apresentacao.mkv",
+       "Tamanho": "62,7 MB",
+       "Tipo": "Vídeo MKV",
+       "Modificado": "05/11/2026 19:03"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "vscroll",
+      "x": 525,
+      "y": 2,
+      "w": 15,
+      "h": 348
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Registro",
+    "x": 304,
+    "y": 478,
+    "w": 542,
+    "h": 192,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 542,
+      "h": 192,
+      "props": {
+       "Título": "Registro"
+      }
+     },
+     {
+      "type": "frame",
+      "kind": "sunken",
+      "name": "Registro",
+      "x": 8,
+      "y": 17,
+      "w": 526,
+      "h": 167,
+      "children": [
+       {
+        "type": "text",
+        "x": 8,
+        "base": 16,
+        "runs": [
+         {
+          "t": "[22:14:03]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Enviando 4 item(ns)...",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 30,
+        "runs": [
+         {
+          "t": "[22:14:04]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " projeto_alpha -> OK (3,1 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 44,
+        "runs": [
+         {
+          "t": "[22:14:05]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " backup_fotos -> OK (1,1 MB)",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 58,
+        "runs": [
+         {
+          "t": "[22:14:09] ERRO 32: arquivo em uso",
+          "mono": true,
+          "size": 10,
+          "bold": true,
+          "color": "#A00000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 72,
+        "runs": [
+         {
+          "t": "[22:14:09]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " video_tutorial.mp4 interrompido",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 86,
+        "runs": [
+         {
+          "t": "[22:14:09]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Fila pausada. Aguardando decisão.",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       },
+       {
+        "type": "text",
+        "x": 8,
+        "base": 100,
+        "runs": [
+         {
+          "t": "[22:14:09]",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000080",
+          "under": false
+         },
+         {
+          "t": " Nenhum arquivo removido da origem.",
+          "mono": true,
+          "size": 10,
+          "bold": false,
+          "color": "#000000",
+          "under": false
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Local de destino",
+    "x": 854,
+    "y": 88,
+    "w": 336,
+    "h": 82.5,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 82.5,
+      "props": {
+       "Título": "Local de destino"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Copiar para:",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "field",
+      "v": "Combo",
+      "x": 8,
+      "y": 34.25,
+      "w": 222,
+      "h": 22,
+      "props": {
+       "Valor": "D:\\Backup_2026\\"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Desabilitado",
+      "x": 236,
+      "y": 33.75,
+      "w": 92,
+      "h": 23,
+      "props": {
+       "Rótulo": "Navegar…",
+       "Mostrar ícone": true
+      },
+      "icon": "i-search"
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 70.75,
+      "runs": [
+       {
+        "t": "148,2 GB livres · pasta criada",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · O que copiar?",
+    "x": 854,
+    "y": 171.5,
+    "w": 336,
+    "h": 97,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 97,
+      "props": {
+       "Título": "O que copiar?"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 17,
+      "w": 59,
+      "h": 18,
+      "props": {
+       "Rótulo": "Arquivos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": false,
+      "x": 81,
+      "y": 17,
+      "w": 49,
+      "h": 18,
+      "props": {
+       "Rótulo": "Pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "rb",
+      "on": false,
+      "enabled": false,
+      "x": 144,
+      "y": 17,
+      "w": 50,
+      "h": 18,
+      "props": {
+       "Rótulo": "Ambos"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 35,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Incluir subpastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": true,
+      "enabled": false,
+      "x": 8,
+      "y": 53,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Manter estrutura de pastas"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": false,
+      "enabled": false,
+      "x": 8,
+      "y": 71,
+      "w": 320,
+      "h": 18,
+      "props": {
+       "Rótulo": "Sobrescrever arquivos existentes"
+      }
+     }
+    ]
+   },
+   {
+    "type": "inst",
+    "comp": "bigbtn",
+    "v": "Desabilitado",
+    "x": 854,
+    "y": 275.5,
+    "w": 336,
+    "h": 30,
+    "props": {
+     "Rótulo": "Enviar"
+    }
+   },
+   {
+    "type": "text",
+    "x": 961.95,
+    "base": 322.5,
+    "runs": [
+     {
+      "t": "transferência interrompida",
+      "mono": false,
+      "size": 11,
+      "bold": false,
+      "color": "#303030",
+      "under": false
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "group",
+    "name": "Grupo · Andamento",
+    "x": 854,
+    "y": 327.25,
+    "w": 336,
+    "h": 342.75,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "group",
+      "x": 0,
+      "y": 0,
+      "w": 336,
+      "h": 342.75,
+      "props": {
+       "Título": "Andamento"
+      }
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 27,
+      "runs": [
+       {
+        "t": "Erro",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": " em video_tutorial.mp4",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 305,
+      "base": 27,
+      "runs": [
+       {
+        "t": "66%",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "prog",
+      "v": "Normal",
+      "x": 8,
+      "y": 34.75,
+      "w": 320,
+      "h": 20,
+      "fill": 205.91
+     },
+     {
+      "type": "text",
+      "x": 8,
+      "base": 67.75,
+      "runs": [
+       {
+        "t": "A cópia foi interrompida · 17,8 MB de 26,8 MB",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#7A0000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 77.5,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 85.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "projeto_alpha",
+       "Estado": "Concluído"
+      },
+      "icon": "i-folder",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Concluído",
+      "x": 8,
+      "y": 118.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "backup_fotos",
+       "Estado": "Concluído"
+      },
+      "icon": "i-folder",
+      "fill": 288
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Falhou",
+      "x": 8,
+      "y": 151.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "video_tutorial.mp4",
+       "Estado": "Falhou"
+      },
+      "icon": "i-video",
+      "fill": 213.11
+     },
+     {
+      "type": "inst",
+      "comp": "qitem",
+      "v": "Aguardando",
+      "x": 8,
+      "y": 184.5,
+      "w": 320,
+      "h": 31,
+      "props": {
+       "Nome": "instalador_setup.exe",
+       "Estado": "Aguardando"
+      },
+      "icon": "i-exe",
+      "fill": 0
+     },
+     {
+      "type": "inst",
+      "comp": "sep",
+      "v": "Horizontal",
+      "x": 8,
+      "y": 303.75,
+      "w": 320,
+      "h": 2
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 172,
+      "y": 311.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Pausar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 253,
+      "y": 311.75,
+      "w": 75,
+      "h": 23,
+      "props": {
+       "Rótulo": "Cancelar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "plain",
+    "name": "Barra de status",
+    "x": 5,
+    "y": 675,
+    "w": 1190,
+    "h": 24,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1,
+      "y": 2,
+      "w": 150,
+      "h": 21,
+      "props": {
+       "Texto": "Erro durante a cópia"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 153,
+      "y": 2,
+      "w": 110,
+      "h": 21,
+      "props": {
+       "Texto": "1 erro"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 265,
+      "y": 2,
+      "w": 818,
+      "h": 21,
+      "props": {
+       "Texto": "D:\\Backup_2026 · aguardando decisão"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "sb",
+      "x": 1085,
+      "y": 2,
+      "w": 104,
+      "h": 21,
+      "props": {
+       "Texto": "66%"
+      }
+     }
+    ]
+   },
+   {
+    "type": "frame",
+    "kind": "dialog",
+    "name": "Diálogo · Erro de cópia",
+    "x": 312,
+    "y": 234,
+    "w": 506,
+    "h": 201.63,
+    "children": [
+     {
+      "type": "inst",
+      "comp": "titlebar",
+      "v": "Ativa",
+      "x": 5,
+      "y": 5,
+      "w": 496,
+      "h": 22,
+      "props": {
+       "Título": "Erro de cópia",
+       "Minimizar e maximizar": false
+      },
+      "icon": "i-err16"
+     },
+     {
+      "type": "icon",
+      "icon": "i-err32",
+      "x": 17,
+      "y": 39,
+      "w": 32,
+      "h": 32,
+      "opacity": 1
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 51,
+      "runs": [
+       {
+        "t": "Não foi possível copiar “video_tutorial.mp4”",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 71.75,
+      "runs": [
+       {
+        "t": "O arquivo está sendo usado por outro programa. Feche o programa que o está utilizando e",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 87.69,
+      "runs": [
+       {
+        "t": "clique em ",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": "Tentar novamente",
+        "mono": false,
+        "size": 11,
+        "bold": true,
+        "color": "#000000",
+        "under": false
+       },
+       {
+        "t": ".",
+        "mono": false,
+        "size": 11,
+        "bold": false,
+        "color": "#000000",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 106.63,
+      "runs": [
+       {
+        "t": "Erro 32: O processo não tem acesso ao arquivo.",
+        "mono": false,
+        "size": 10,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "text",
+      "x": 61,
+      "base": 121.13,
+      "runs": [
+       {
+        "t": "Destino: D:\\Backup_2026\\video_tutorial.mp4",
+        "mono": false,
+        "size": 10,
+        "bold": false,
+        "color": "#303030",
+        "under": false
+       }
+      ]
+     },
+     {
+      "type": "inst",
+      "comp": "cb",
+      "on": false,
+      "enabled": true,
+      "x": 61,
+      "y": 133.63,
+      "w": 428,
+      "h": 18,
+      "props": {
+       "Rótulo": "Aplicar a todos os itens restantes"
+      }
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Padrão",
+      "x": 209,
+      "y": 161.63,
+      "w": 114,
+      "h": 25,
+      "props": {
+       "Rótulo": "Tentar novamente",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 329,
+      "y": 161.63,
+      "w": 78,
+      "h": 23,
+      "props": {
+       "Rótulo": "Ignorar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     },
+     {
+      "type": "inst",
+      "comp": "btn",
+      "v": "Normal",
+      "x": 413,
+      "y": 161.63,
+      "w": 78,
+      "h": 23,
+      "props": {
+       "Rótulo": "Cancelar",
+       "Mostrar ícone": false
+      },
+      "icon": null
+     }
+    ]
+   }
+  ]
+ }
+]

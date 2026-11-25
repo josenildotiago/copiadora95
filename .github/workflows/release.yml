@@ -1,0 +1,150 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: # gera os pacotes como artefatos, sem publicar release
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    name: Pacote ${{ matrix.nome }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - nome: linux-x86_64
+            os: ubuntu-22.04
+          - nome: windows-x86_64
+            os: windows-latest
+          - nome: macos-universal
+            os: macos-14
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Versão
+        id: v
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF_NAME#v}"; else V="$(grep -m1 '^version' Cargo.toml | cut -d'"' -f2)-dev"; fi
+          echo "versao=$V" >> "$GITHUB_OUTPUT"
+          echo "pacote=copiadora95-$V-${{ matrix.nome }}" >> "$GITHUB_OUTPUT"
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.os == 'macos-14' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: ${{ matrix.nome }}
+
+      # ---------------- Linux ----------------
+      - name: Linux — dependências e build
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update && sudo apt-get install -y libfontconfig1-dev libxkbcommon-dev
+          cargo build --release --locked
+      - name: Linux — empacotar
+        if: runner.os == 'Linux'
+        run: |
+          P=${{ steps.v.outputs.pacote }}
+          mkdir -p dist/copiadora95
+          cp target/release/copiadora95 README.md LICENSE NOTICE.md CHANGELOG.md dist/copiadora95/
+          tar -C dist -czf "dist/$P.tar.gz" copiadora95
+          rm -rf dist/copiadora95
+
+      # ---------------- Windows ----------------
+      - name: Windows — build
+        if: runner.os == 'Windows'
+        run: cargo build --release --locked
+      - name: Windows — empacotar
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $P = "${{ steps.v.outputs.pacote }}"
+          New-Item -ItemType Directory -Force dist/copiadora95 | Out-Null
+          Copy-Item target/release/copiadora95.exe, README.md, LICENSE, NOTICE.md, CHANGELOG.md dist/copiadora95/
+          Compress-Archive -Path dist/copiadora95 -DestinationPath "dist/$P.zip"
+          Remove-Item -Recurse dist/copiadora95
+
+      # ---------------- macOS (universal) ----------------
+      - name: macOS — build universal
+        if: runner.os == 'macOS'
+        run: |
+          cargo build --release --locked --target aarch64-apple-darwin
+          cargo build --release --locked --target x86_64-apple-darwin
+          mkdir -p dist
+          lipo -create -output dist/copiadora95 \
+            target/aarch64-apple-darwin/release/copiadora95 \
+            target/x86_64-apple-darwin/release/copiadora95
+      - name: macOS — .app e .dmg
+        if: runner.os == 'macOS'
+        run: |
+          P=${{ steps.v.outputs.pacote }}
+          APP="dist/dmg/Copiadora 95.app"
+          mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+          mv dist/copiadora95 "$APP/Contents/MacOS/copiadora95"
+          sed "s/__VERSION__/${{ steps.v.outputs.versao }}/g" packaging/macos/Info.plist > "$APP/Contents/Info.plist"
+          codesign --force --deep --sign - "$APP"   # assinatura ad-hoc (sem conta de desenvolvedor)
+          ln -s /Applications dist/dmg/Applications
+          cp LICENSE NOTICE.md dist/dmg/
+          hdiutil create -volname "Copiadora 95" -srcfolder dist/dmg -ov -format UDZO "dist/$P.dmg"
+          rm -rf dist/dmg
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.nome }}
+          path: dist/*
+          if-no-files-found: error
+
+  publicar:
+    name: Publicar release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Checksums
+        working-directory: dist
+        run: sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+      - name: Notas da versão (CHANGELOG + instruções)
+        run: |
+          V="${GITHUB_REF_NAME#v}"
+          awk -v v="$V" '
+            $0 ~ "^## \\[" v "\\]" {on=1; next}
+            on && /^## \[/ {exit}
+            on {print}
+          ' CHANGELOG.md > notas.md
+          cat >> notas.md <<'TXT'
+
+          ## Downloads
+
+          | Sistema | Arquivo |
+          |---|---|
+          | Windows 10/11 (64 bits) | `*-windows-x86_64.zip` |
+          | Linux x86_64 (glibc ≥ 2.35) | `*-linux-x86_64.tar.gz` |
+          | macOS 11+ (Intel e Apple Silicon) | `*-macos-universal.dmg` |
+
+          Confira a integridade com `SHA256SUMS.txt`.
+
+          > Os executáveis ainda não têm assinatura digital: no Windows use *Mais informações → Executar assim mesmo*;
+          > no macOS, clique com o botão direito no app → *Abrir*.
+          TXT
+          sed -i 's/^          //' notas.md
+          cat notas.md
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Copiadora 95 ${{ github.ref_name }}
+          body_path: notas.md
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          files: dist/*
+          fail_on_unmatched_files: true
