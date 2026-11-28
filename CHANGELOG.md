@@ -5,6 +5,13 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ## [Não lançado]
 
+### Adicionado
+- Bisel: tipos `padrao` (botão padrão, 3 px pretos) e `gravado` (moldura de grupo); anéis genéricos de 1 px.
+- Teste `tests/bisel_pixels.rs`: renderiza o Bisel sem janela e compara pixel a pixel com `referencia/telas/`.
+
+### Corrigido
+- CI e Release: runner do macOS trocado de `macos-14` (não suportado mais) para `macos-15`.
+
 ## [0.1.0-alpha.1] - 2026-11-25
 
 ### Adicionado

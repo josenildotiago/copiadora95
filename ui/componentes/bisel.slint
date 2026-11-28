@@ -1,29 +1,66 @@
 import { Win95 } from "../tokens.slint";
 
-// Bisel 3D do Win95: 2 anéis de 1 px × 4 lados (equivale aos estilos Bisel/* do FigCraft).
-export enum TipoBisel { elevado, afundado, pressionado, painel }
+// Bisel 3D do Win95 (equivale aos estilos Bisel/* do FigCraft e às classes de w95.css).
+// Até 4 anéis de 1 px, do mais externo (0) para o mais interno (3). Cada anel tem a cor de
+// cima/esquerda (a) e a de baixo/direita (b); nos cantos superior-direito e inferior-esquerdo vence a cor b.
+//
+//   elevado     luz/preto     branco/sombra                         .out, janelas, diálogos, botões
+//   afundado    sombra/branco preto/luz                             .in, campos, listas, árvore
+//   pressionado preto/luz     sombra/branco                         .btn.pressed
+//   padrao      preto/preto   preto/preto   preto/preto   branco/sombra   .btn.def (inclui o anel de foco)
+//   painel      sombra/branco                                       .thin-in, barra de status
+//   gravado     sombra/sombra branco/—                              .group (moldura do grupo)
+export enum TipoBisel { elevado, afundado, pressionado, padrao, painel, gravado }
+
+component Anel {
+    in property <int> i;
+    in property <color> a;
+    in property <color> b;
+    property <length> d: i * 1px;
+    // sem cor b (ex.: gravado), a linha a vai até o fim, como o `box-shadow: inset 1px 1px` do CSS
+    property <length> fim: b == transparent ? 0px : 1px;
+
+    Rectangle { x: d; y: d; width: parent.width - 2 * d - fim; height: 1px; background: a; }
+    Rectangle { x: d; y: d; width: 1px; height: parent.height - 2 * d - fim; background: a; }
+    Rectangle { x: d; y: parent.height - 1px - d; width: parent.width - 2 * d; height: 1px; background: b; }
+    Rectangle { x: parent.width - 1px - d; y: d; width: 1px; height: parent.height - 2 * d; background: b; }
+}
 
 export component Bisel inherits Rectangle {
     in property <TipoBisel> tipo: TipoBisel.elevado;
     in property <color> fundo: tipo == TipoBisel.afundado ? Win95.branco : Win95.face;
     background: fundo;
 
-    // cores: externo (cima/esquerda, baixo/direita) e interno (cima/esquerda, baixo/direita)
-    property <color> ext-a: tipo == TipoBisel.elevado ? Win95.luz : tipo == TipoBisel.afundado ? Win95.sombra : tipo == TipoBisel.pressionado ? Win95.preto : Win95.sombra;
-    property <color> ext-b: tipo == TipoBisel.elevado ? Win95.preto : tipo == TipoBisel.afundado ? Win95.branco : tipo == TipoBisel.pressionado ? Win95.luz : Win95.branco;
-    property <color> int-a: tipo == TipoBisel.elevado ? Win95.branco : tipo == TipoBisel.afundado ? Win95.preto : tipo == TipoBisel.pressionado ? Win95.sombra : transparent;
-    property <color> int-b: tipo == TipoBisel.elevado ? Win95.sombra : tipo == TipoBisel.afundado ? Win95.luz : tipo == TipoBisel.pressionado ? Win95.branco : transparent;
+    property <bool> elevado: tipo == TipoBisel.elevado;
+    property <bool> afundado: tipo == TipoBisel.afundado;
+    property <bool> pressionado: tipo == TipoBisel.pressionado;
+    property <bool> padrao: tipo == TipoBisel.padrao;
+    property <bool> painel: tipo == TipoBisel.painel;
 
-    // anel interno
-    Rectangle { x: 1px; y: 1px; width: parent.width - 3px; height: 1px; background: int-a; }
-    Rectangle { x: 1px; y: 1px; width: 1px; height: parent.height - 3px; background: int-a; }
-    Rectangle { x: 1px; y: parent.height - 2px; width: parent.width - 2px; height: 1px; background: int-b; }
-    Rectangle { x: parent.width - 2px; y: 1px; width: 1px; height: parent.height - 2px; background: int-b; }
-    // anel externo
-    Rectangle { x: 0; y: 0; width: parent.width - 1px; height: 1px; background: ext-a; }
-    Rectangle { x: 0; y: 0; width: 1px; height: parent.height - 1px; background: ext-a; }
-    Rectangle { x: 0; y: parent.height - 1px; width: parent.width; height: 1px; background: ext-b; }
-    Rectangle { x: parent.width - 1px; y: 0; width: 1px; height: parent.height; background: ext-b; }
+    Anel {
+        x: 0; y: 0; width: parent.width; height: parent.height;
+        i: 0;
+        a: elevado ? Win95.luz : pressionado || padrao ? Win95.preto : Win95.sombra;
+        b: elevado || padrao ? Win95.preto : pressionado ? Win95.luz : afundado || painel ? Win95.branco : Win95.sombra;
+    }
+    Anel {
+        x: 0; y: 0; width: parent.width; height: parent.height;
+        i: 1;
+        a: elevado ? Win95.branco : afundado || padrao ? Win95.preto : pressionado ? Win95.sombra : painel ? transparent : Win95.branco;
+        b: elevado ? Win95.sombra : afundado ? Win95.luz : padrao ? Win95.preto : pressionado ? Win95.branco : transparent;
+    }
+    Anel {
+        x: 0; y: 0; width: parent.width; height: parent.height;
+        i: 2;
+        a: padrao ? Win95.preto : transparent;
+        b: padrao ? Win95.preto : transparent;
+    }
+    Anel {
+        x: 0; y: 0; width: parent.width; height: parent.height;
+        i: 3;
+        a: padrao ? Win95.branco : transparent;
+        b: padrao ? Win95.sombra : transparent;
+    }
 
     @children
 }

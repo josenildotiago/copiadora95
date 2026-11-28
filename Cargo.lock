@@ -794,6 +794,7 @@ dependencies = [
 name = "copiadora95"
 version = "0.1.0-alpha.1"
 dependencies = [
+ "png",
  "slint",
  "slint-build",
 ]

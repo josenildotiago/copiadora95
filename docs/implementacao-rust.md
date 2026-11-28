@@ -53,5 +53,9 @@ as mesmas propriedades e as mesmas variantes (enum `estado`). O motor de cópia 
 
 ## Consequências
 - Mudança visual: muda primeiro no FigCraft, exporta de novo a `referencia/` e depois ajusta o `.slint`. O design continua sendo a fonte.
-- Slint não tem bisel de 4 cores pronto, então o componente `Bisel` é a peça-chave. Fazer e validar ele primeiro, com pixel diff.
+- Slint não tem bisel de 4 cores pronto, então o componente `Bisel` é a peça-chave. **Feito e validado** (2026-11-28):
+  `cargo test --test bisel_pixels` compara elevado, afundado, painel, padrão e gravado com a referência (0 px de diferença
+  nas bordas). `pressionado` ainda sem gabarito: o único caso nas telas está em coordenada fracionária.
+- No design, a barra de rolagem da lista de arquivos cobre 1 px do anel interno do afundado. Decidir na `Rolagem vertical`
+  se isso é fiel ao Win95 ou se corrige no FigCraft.
 - Pendente: confirmar a plataforma-alvo (Windows? Linux?) antes do motor de cópia; ela define o erro "em uso" e os diálogos de pasta.
